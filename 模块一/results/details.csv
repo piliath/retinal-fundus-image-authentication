@@ -1,0 +1,325 @@
+﻿数据集,步骤,查询,类别,返回,是否正确
+Vistel,整图 HOG,vistel0_left_0.png,,vistel17_left_2.png,错
+Vistel,整图 HOG,vistel0_right_0.png,,vistel7_right_1.png,错
+Vistel,整图 HOG,vistel10_left_0.png,,vistel10_left_3.png,对
+Vistel,整图 HOG,vistel10_right_0.png,,vistel10_right_1.png,对
+Vistel,整图 HOG,vistel13_left_0.png,,vistel13_left_2.png,对
+Vistel,整图 HOG,vistel13_right_0.png,,vistel17_right_4.png,错
+Vistel,整图 HOG,vistel14_left_0.png,,vistel16_left_3.png,错
+Vistel,整图 HOG,vistel14_right_0.png,,vistel18_right_2.png,错
+Vistel,整图 HOG,vistel15_left_0.png,,vistel15_left_4.png,对
+Vistel,整图 HOG,vistel15_right_0.png,,vistel15_right_4.png,对
+Vistel,整图 HOG,vistel16_left_0.png,,vistel16_left_3.png,对
+Vistel,整图 HOG,vistel16_right_0.png,,vistel16_right_11.png,对
+Vistel,整图 HOG,vistel17_left_0.png,,vistel17_left_2.png,对
+Vistel,整图 HOG,vistel17_right_0.png,,vistel17_right_1.png,对
+Vistel,整图 HOG,vistel18_left_0.png,,vistel18_left_1.png,对
+Vistel,整图 HOG,vistel18_right_0.png,,vistel18_right_5.png,对
+Vistel,整图 HOG,vistel19_left_0.png,,vistel19_left_1.png,对
+Vistel,整图 HOG,vistel19_right_0.png,,vistel16_right_6.png,错
+Vistel,整图 HOG,vistel22_left_0.png,,vistel22_left_1.png,对
+Vistel,整图 HOG,vistel22_right_0.png,,vistel22_right_2.png,对
+Vistel,整图 HOG,vistel23_left_0.png,,vistel23_left_2.png,对
+Vistel,整图 HOG,vistel23_right_0.png,,vistel23_right_1.png,对
+Vistel,整图 HOG,vistel24_left_0.png,,vistel24_left_3.png,对
+Vistel,整图 HOG,vistel24_right_0.png,,vistel24_right_3.png,对
+Vistel,整图 HOG,vistel25_left_0.png,,vistel25_left_7.png,对
+Vistel,整图 HOG,vistel25_right_0.png,,vistel25_right_1.png,对
+Vistel,整图 HOG,vistel2_left_0.png,,vistel16_left_8.png,错
+Vistel,整图 HOG,vistel2_right_0.png,,vistel2_right_1.png,对
+Vistel,整图 HOG,vistel3_left_0.png,,vistel3_left_1.png,对
+Vistel,整图 HOG,vistel3_right_0.png,,vistel3_right_1.png,对
+Vistel,整图 HOG,vistel4_left_0.png,,vistel4_left_2.png,对
+Vistel,整图 HOG,vistel4_right_0.png,,vistel4_right_4.png,对
+Vistel,整图 HOG,vistel5_left_0.png,,vistel5_left_1.png,对
+Vistel,整图 HOG,vistel5_right_0.png,,vistel5_right_1.png,对
+Vistel,整图 HOG,vistel7_left_0.png,,vistel7_left_1.png,对
+Vistel,整图 HOG,vistel7_right_0.png,,vistel7_right_2.png,对
+Vistel,整图 HOG,vistel8_left_0.png,,vistel8_left_2.png,对
+Vistel,整图 HOG,vistel8_right_0.png,,vistel17_right_4.png,错
+Vistel,整图 HOG,vistel9_left_0.png,,vistel9_left_2.png,对
+Vistel,整图 HOG,vistel9_right_0.png,,vistel17_right_3.png,错
+Vistel,整图 HOG + 允许平移,vistel0_left_0.png,,vistel17_left_2.png,错
+Vistel,整图 HOG + 允许平移,vistel0_right_0.png,,vistel0_right_1.png,对
+Vistel,整图 HOG + 允许平移,vistel10_left_0.png,,vistel10_left_3.png,对
+Vistel,整图 HOG + 允许平移,vistel10_right_0.png,,vistel10_right_1.png,对
+Vistel,整图 HOG + 允许平移,vistel13_left_0.png,,vistel13_left_1.png,对
+Vistel,整图 HOG + 允许平移,vistel13_right_0.png,,vistel13_right_2.png,对
+Vistel,整图 HOG + 允许平移,vistel14_left_0.png,,vistel14_left_1.png,对
+Vistel,整图 HOG + 允许平移,vistel14_right_0.png,,vistel14_right_1.png,对
+Vistel,整图 HOG + 允许平移,vistel15_left_0.png,,vistel15_left_4.png,对
+Vistel,整图 HOG + 允许平移,vistel15_right_0.png,,vistel15_right_4.png,对
+Vistel,整图 HOG + 允许平移,vistel16_left_0.png,,vistel16_left_3.png,对
+Vistel,整图 HOG + 允许平移,vistel16_right_0.png,,vistel16_right_11.png,对
+Vistel,整图 HOG + 允许平移,vistel17_left_0.png,,vistel17_left_2.png,对
+Vistel,整图 HOG + 允许平移,vistel17_right_0.png,,vistel17_right_1.png,对
+Vistel,整图 HOG + 允许平移,vistel18_left_0.png,,vistel18_left_1.png,对
+Vistel,整图 HOG + 允许平移,vistel18_right_0.png,,vistel18_right_5.png,对
+Vistel,整图 HOG + 允许平移,vistel19_left_0.png,,vistel19_left_1.png,对
+Vistel,整图 HOG + 允许平移,vistel19_right_0.png,,vistel19_right_1.png,对
+Vistel,整图 HOG + 允许平移,vistel22_left_0.png,,vistel22_left_1.png,对
+Vistel,整图 HOG + 允许平移,vistel22_right_0.png,,vistel22_right_2.png,对
+Vistel,整图 HOG + 允许平移,vistel23_left_0.png,,vistel23_left_2.png,对
+Vistel,整图 HOG + 允许平移,vistel23_right_0.png,,vistel23_right_1.png,对
+Vistel,整图 HOG + 允许平移,vistel24_left_0.png,,vistel24_left_3.png,对
+Vistel,整图 HOG + 允许平移,vistel24_right_0.png,,vistel24_right_3.png,对
+Vistel,整图 HOG + 允许平移,vistel25_left_0.png,,vistel25_left_7.png,对
+Vistel,整图 HOG + 允许平移,vistel25_right_0.png,,vistel25_right_1.png,对
+Vistel,整图 HOG + 允许平移,vistel2_left_0.png,,vistel16_left_8.png,错
+Vistel,整图 HOG + 允许平移,vistel2_right_0.png,,vistel2_right_1.png,对
+Vistel,整图 HOG + 允许平移,vistel3_left_0.png,,vistel3_left_1.png,对
+Vistel,整图 HOG + 允许平移,vistel3_right_0.png,,vistel3_right_1.png,对
+Vistel,整图 HOG + 允许平移,vistel4_left_0.png,,vistel4_left_2.png,对
+Vistel,整图 HOG + 允许平移,vistel4_right_0.png,,vistel4_right_4.png,对
+Vistel,整图 HOG + 允许平移,vistel5_left_0.png,,vistel5_left_1.png,对
+Vistel,整图 HOG + 允许平移,vistel5_right_0.png,,vistel5_right_1.png,对
+Vistel,整图 HOG + 允许平移,vistel7_left_0.png,,vistel7_left_1.png,对
+Vistel,整图 HOG + 允许平移,vistel7_right_0.png,,vistel7_right_2.png,对
+Vistel,整图 HOG + 允许平移,vistel8_left_0.png,,vistel8_left_2.png,对
+Vistel,整图 HOG + 允许平移,vistel8_right_0.png,,vistel8_right_2.png,对
+Vistel,整图 HOG + 允许平移,vistel9_left_0.png,,vistel9_left_2.png,对
+Vistel,整图 HOG + 允许平移,vistel9_right_0.png,,vistel9_right_1.png,对
+Vistel,视盘 HOG + 允许平移,vistel0_left_0.png,,vistel0_left_1.png,对
+Vistel,视盘 HOG + 允许平移,vistel0_right_0.png,,vistel0_right_1.png,对
+Vistel,视盘 HOG + 允许平移,vistel10_left_0.png,,vistel10_left_1.png,对
+Vistel,视盘 HOG + 允许平移,vistel10_right_0.png,,vistel10_right_1.png,对
+Vistel,视盘 HOG + 允许平移,vistel13_left_0.png,,vistel13_left_2.png,对
+Vistel,视盘 HOG + 允许平移,vistel13_right_0.png,,vistel13_right_2.png,对
+Vistel,视盘 HOG + 允许平移,vistel14_left_0.png,,vistel14_left_1.png,对
+Vistel,视盘 HOG + 允许平移,vistel14_right_0.png,,vistel14_right_1.png,对
+Vistel,视盘 HOG + 允许平移,vistel15_left_0.png,,vistel15_left_1.png,对
+Vistel,视盘 HOG + 允许平移,vistel15_right_0.png,,vistel15_right_1.png,对
+Vistel,视盘 HOG + 允许平移,vistel16_left_0.png,,vistel16_left_8.png,对
+Vistel,视盘 HOG + 允许平移,vistel16_right_0.png,,vistel16_right_8.png,对
+Vistel,视盘 HOG + 允许平移,vistel17_left_0.png,,vistel17_left_1.png,对
+Vistel,视盘 HOG + 允许平移,vistel17_right_0.png,,vistel17_right_4.png,对
+Vistel,视盘 HOG + 允许平移,vistel18_left_0.png,,vistel18_left_1.png,对
+Vistel,视盘 HOG + 允许平移,vistel18_right_0.png,,vistel18_right_5.png,对
+Vistel,视盘 HOG + 允许平移,vistel19_left_0.png,,vistel19_left_1.png,对
+Vistel,视盘 HOG + 允许平移,vistel19_right_0.png,,vistel19_right_1.png,对
+Vistel,视盘 HOG + 允许平移,vistel22_left_0.png,,vistel22_left_2.png,对
+Vistel,视盘 HOG + 允许平移,vistel22_right_0.png,,vistel22_right_5.png,对
+Vistel,视盘 HOG + 允许平移,vistel23_left_0.png,,vistel23_left_2.png,对
+Vistel,视盘 HOG + 允许平移,vistel23_right_0.png,,vistel23_right_1.png,对
+Vistel,视盘 HOG + 允许平移,vistel24_left_0.png,,vistel24_left_3.png,对
+Vistel,视盘 HOG + 允许平移,vistel24_right_0.png,,vistel24_right_2.png,对
+Vistel,视盘 HOG + 允许平移,vistel25_left_0.png,,vistel25_left_11.png,对
+Vistel,视盘 HOG + 允许平移,vistel25_right_0.png,,vistel25_right_5.png,对
+Vistel,视盘 HOG + 允许平移,vistel2_left_0.png,,vistel2_left_1.png,对
+Vistel,视盘 HOG + 允许平移,vistel2_right_0.png,,vistel2_right_1.png,对
+Vistel,视盘 HOG + 允许平移,vistel3_left_0.png,,vistel3_left_2.png,对
+Vistel,视盘 HOG + 允许平移,vistel3_right_0.png,,vistel3_right_3.png,对
+Vistel,视盘 HOG + 允许平移,vistel4_left_0.png,,vistel4_left_2.png,对
+Vistel,视盘 HOG + 允许平移,vistel4_right_0.png,,vistel4_right_1.png,对
+Vistel,视盘 HOG + 允许平移,vistel5_left_0.png,,vistel5_left_1.png,对
+Vistel,视盘 HOG + 允许平移,vistel5_right_0.png,,vistel5_right_1.png,对
+Vistel,视盘 HOG + 允许平移,vistel7_left_0.png,,vistel7_left_1.png,对
+Vistel,视盘 HOG + 允许平移,vistel7_right_0.png,,vistel7_right_1.png,对
+Vistel,视盘 HOG + 允许平移,vistel8_left_0.png,,vistel8_left_2.png,对
+Vistel,视盘 HOG + 允许平移,vistel8_right_0.png,,vistel8_right_2.png,对
+Vistel,视盘 HOG + 允许平移,vistel9_left_0.png,,vistel9_left_1.png,对
+Vistel,视盘 HOG + 允许平移,vistel9_right_0.png,,vistel9_right_2.png,对
+Vistel,最终方案：两者相加,vistel0_left_0.png,,vistel0_left_1.png,对
+Vistel,最终方案：两者相加,vistel0_right_0.png,,vistel0_right_1.png,对
+Vistel,最终方案：两者相加,vistel10_left_0.png,,vistel10_left_3.png,对
+Vistel,最终方案：两者相加,vistel10_right_0.png,,vistel10_right_1.png,对
+Vistel,最终方案：两者相加,vistel13_left_0.png,,vistel13_left_2.png,对
+Vistel,最终方案：两者相加,vistel13_right_0.png,,vistel13_right_2.png,对
+Vistel,最终方案：两者相加,vistel14_left_0.png,,vistel14_left_1.png,对
+Vistel,最终方案：两者相加,vistel14_right_0.png,,vistel14_right_1.png,对
+Vistel,最终方案：两者相加,vistel15_left_0.png,,vistel15_left_1.png,对
+Vistel,最终方案：两者相加,vistel15_right_0.png,,vistel15_right_4.png,对
+Vistel,最终方案：两者相加,vistel16_left_0.png,,vistel16_left_1.png,对
+Vistel,最终方案：两者相加,vistel16_right_0.png,,vistel16_right_8.png,对
+Vistel,最终方案：两者相加,vistel17_left_0.png,,vistel17_left_2.png,对
+Vistel,最终方案：两者相加,vistel17_right_0.png,,vistel17_right_4.png,对
+Vistel,最终方案：两者相加,vistel18_left_0.png,,vistel18_left_1.png,对
+Vistel,最终方案：两者相加,vistel18_right_0.png,,vistel18_right_5.png,对
+Vistel,最终方案：两者相加,vistel19_left_0.png,,vistel19_left_1.png,对
+Vistel,最终方案：两者相加,vistel19_right_0.png,,vistel19_right_1.png,对
+Vistel,最终方案：两者相加,vistel22_left_0.png,,vistel22_left_2.png,对
+Vistel,最终方案：两者相加,vistel22_right_0.png,,vistel22_right_3.png,对
+Vistel,最终方案：两者相加,vistel23_left_0.png,,vistel23_left_2.png,对
+Vistel,最终方案：两者相加,vistel23_right_0.png,,vistel23_right_1.png,对
+Vistel,最终方案：两者相加,vistel24_left_0.png,,vistel24_left_3.png,对
+Vistel,最终方案：两者相加,vistel24_right_0.png,,vistel24_right_2.png,对
+Vistel,最终方案：两者相加,vistel25_left_0.png,,vistel25_left_7.png,对
+Vistel,最终方案：两者相加,vistel25_right_0.png,,vistel25_right_1.png,对
+Vistel,最终方案：两者相加,vistel2_left_0.png,,vistel2_left_1.png,对
+Vistel,最终方案：两者相加,vistel2_right_0.png,,vistel2_right_1.png,对
+Vistel,最终方案：两者相加,vistel3_left_0.png,,vistel3_left_1.png,对
+Vistel,最终方案：两者相加,vistel3_right_0.png,,vistel3_right_1.png,对
+Vistel,最终方案：两者相加,vistel4_left_0.png,,vistel4_left_2.png,对
+Vistel,最终方案：两者相加,vistel4_right_0.png,,vistel4_right_1.png,对
+Vistel,最终方案：两者相加,vistel5_left_0.png,,vistel5_left_1.png,对
+Vistel,最终方案：两者相加,vistel5_right_0.png,,vistel5_right_1.png,对
+Vistel,最终方案：两者相加,vistel7_left_0.png,,vistel7_left_1.png,对
+Vistel,最终方案：两者相加,vistel7_right_0.png,,vistel7_right_1.png,对
+Vistel,最终方案：两者相加,vistel8_left_0.png,,vistel8_left_2.png,对
+Vistel,最终方案：两者相加,vistel8_right_0.png,,vistel8_right_2.png,对
+Vistel,最终方案：两者相加,vistel9_left_0.png,,vistel9_left_1.png,对
+Vistel,最终方案：两者相加,vistel9_right_0.png,,vistel9_right_1.png,对
+FIRE,整图 HOG,fire_eye_00_img0.png,A,fire_eye_00_img1.png,对
+FIRE,整图 HOG,fire_eye_01_img0.png,A,fire_eye_01_img3.png,对
+FIRE,整图 HOG,fire_eye_02_img0.png,A,fire_eye_02_img1.png,对
+FIRE,整图 HOG,fire_eye_03_img0.png,A+P,fire_eye_03_img3.png,对
+FIRE,整图 HOG,fire_eye_04_img0.png,A,fire_eye_04_img1.png,对
+FIRE,整图 HOG,fire_eye_05_img0.png,P,fire_eye_39_img2.png,错
+FIRE,整图 HOG,fire_eye_06_img0.png,P,fire_eye_38_img1.png,错
+FIRE,整图 HOG,fire_eye_07_img0.png,P,fire_eye_04_img1.png,错
+FIRE,整图 HOG,fire_eye_08_img0.png,P,fire_eye_34_img1.png,错
+FIRE,整图 HOG,fire_eye_09_img0.png,P+S,fire_eye_09_img3.png,对
+FIRE,整图 HOG,fire_eye_10_img0.png,P,fire_eye_07_img2.png,错
+FIRE,整图 HOG,fire_eye_11_img0.png,P,fire_eye_20_img1.png,错
+FIRE,整图 HOG,fire_eye_12_img0.png,P,fire_eye_28_img1.png,错
+FIRE,整图 HOG,fire_eye_13_img0.png,P,fire_eye_12_img2.png,错
+FIRE,整图 HOG,fire_eye_14_img0.png,P,fire_eye_06_img1.png,错
+FIRE,整图 HOG,fire_eye_15_img0.png,P,fire_eye_27_img1.png,错
+FIRE,整图 HOG,fire_eye_16_img0.png,P,fire_eye_39_img2.png,错
+FIRE,整图 HOG,fire_eye_17_img0.png,P,fire_eye_20_img1.png,错
+FIRE,整图 HOG,fire_eye_18_img0.png,P,fire_eye_12_img1.png,错
+FIRE,整图 HOG,fire_eye_19_img0.png,P,fire_eye_09_img3.png,错
+FIRE,整图 HOG,fire_eye_20_img0.png,P,fire_eye_23_img1.png,错
+FIRE,整图 HOG,fire_eye_21_img0.png,P,fire_eye_00_img1.png,错
+FIRE,整图 HOG,fire_eye_22_img0.png,P,fire_eye_00_img1.png,错
+FIRE,整图 HOG,fire_eye_23_img0.png,P,fire_eye_09_img3.png,错
+FIRE,整图 HOG,fire_eye_24_img0.png,P,fire_eye_04_img2.png,错
+FIRE,整图 HOG,fire_eye_25_img0.png,P,fire_eye_07_img1.png,错
+FIRE,整图 HOG,fire_eye_26_img0.png,P,fire_eye_00_img1.png,错
+FIRE,整图 HOG,fire_eye_27_img0.png,P,fire_eye_08_img2.png,错
+FIRE,整图 HOG,fire_eye_28_img0.png,P,fire_eye_14_img1.png,错
+FIRE,整图 HOG,fire_eye_29_img0.png,P,fire_eye_25_img1.png,错
+FIRE,整图 HOG,fire_eye_30_img0.png,S,fire_eye_30_img2.png,对
+FIRE,整图 HOG,fire_eye_31_img0.png,S,fire_eye_31_img1.png,对
+FIRE,整图 HOG,fire_eye_32_img0.png,S,fire_eye_32_img2.png,对
+FIRE,整图 HOG,fire_eye_33_img0.png,S,fire_eye_33_img1.png,对
+FIRE,整图 HOG,fire_eye_34_img0.png,P+S,fire_eye_34_img2.png,对
+FIRE,整图 HOG,fire_eye_35_img0.png,S,fire_eye_35_img1.png,对
+FIRE,整图 HOG,fire_eye_36_img0.png,S,fire_eye_36_img1.png,对
+FIRE,整图 HOG,fire_eye_37_img0.png,S,fire_eye_37_img1.png,对
+FIRE,整图 HOG,fire_eye_38_img0.png,S,fire_eye_38_img1.png,对
+FIRE,整图 HOG,fire_eye_39_img0.png,S,fire_eye_39_img1.png,对
+FIRE,整图 HOG,fire_eye_40_img0.png,S,fire_eye_40_img1.png,对
+FIRE,整图 HOG + 允许平移,fire_eye_00_img0.png,A,fire_eye_00_img1.png,对
+FIRE,整图 HOG + 允许平移,fire_eye_01_img0.png,A,fire_eye_01_img3.png,对
+FIRE,整图 HOG + 允许平移,fire_eye_02_img0.png,A,fire_eye_02_img1.png,对
+FIRE,整图 HOG + 允许平移,fire_eye_03_img0.png,A+P,fire_eye_03_img3.png,对
+FIRE,整图 HOG + 允许平移,fire_eye_04_img0.png,A,fire_eye_04_img1.png,对
+FIRE,整图 HOG + 允许平移,fire_eye_05_img0.png,P,fire_eye_05_img2.png,对
+FIRE,整图 HOG + 允许平移,fire_eye_06_img0.png,P,fire_eye_03_img4.png,错
+FIRE,整图 HOG + 允许平移,fire_eye_07_img0.png,P,fire_eye_25_img1.png,错
+FIRE,整图 HOG + 允许平移,fire_eye_08_img0.png,P,fire_eye_08_img3.png,对
+FIRE,整图 HOG + 允许平移,fire_eye_09_img0.png,P+S,fire_eye_09_img3.png,对
+FIRE,整图 HOG + 允许平移,fire_eye_10_img0.png,P,fire_eye_07_img2.png,错
+FIRE,整图 HOG + 允许平移,fire_eye_11_img0.png,P,fire_eye_20_img1.png,错
+FIRE,整图 HOG + 允许平移,fire_eye_12_img0.png,P,fire_eye_19_img1.png,错
+FIRE,整图 HOG + 允许平移,fire_eye_13_img0.png,P,fire_eye_13_img1.png,对
+FIRE,整图 HOG + 允许平移,fire_eye_14_img0.png,P,fire_eye_14_img1.png,对
+FIRE,整图 HOG + 允许平移,fire_eye_15_img0.png,P,fire_eye_15_img1.png,对
+FIRE,整图 HOG + 允许平移,fire_eye_16_img0.png,P,fire_eye_10_img3.png,错
+FIRE,整图 HOG + 允许平移,fire_eye_17_img0.png,P,fire_eye_17_img1.png,对
+FIRE,整图 HOG + 允许平移,fire_eye_18_img0.png,P,fire_eye_18_img1.png,对
+FIRE,整图 HOG + 允许平移,fire_eye_19_img0.png,P,fire_eye_23_img1.png,错
+FIRE,整图 HOG + 允许平移,fire_eye_20_img0.png,P,fire_eye_20_img1.png,对
+FIRE,整图 HOG + 允许平移,fire_eye_21_img0.png,P,fire_eye_21_img1.png,对
+FIRE,整图 HOG + 允许平移,fire_eye_22_img0.png,P,fire_eye_00_img1.png,错
+FIRE,整图 HOG + 允许平移,fire_eye_23_img0.png,P,fire_eye_23_img1.png,对
+FIRE,整图 HOG + 允许平移,fire_eye_24_img0.png,P,fire_eye_25_img1.png,错
+FIRE,整图 HOG + 允许平移,fire_eye_25_img0.png,P,fire_eye_05_img1.png,错
+FIRE,整图 HOG + 允许平移,fire_eye_26_img0.png,P,fire_eye_26_img1.png,对
+FIRE,整图 HOG + 允许平移,fire_eye_27_img0.png,P,fire_eye_08_img2.png,错
+FIRE,整图 HOG + 允许平移,fire_eye_28_img0.png,P,fire_eye_28_img1.png,对
+FIRE,整图 HOG + 允许平移,fire_eye_29_img0.png,P,fire_eye_29_img1.png,对
+FIRE,整图 HOG + 允许平移,fire_eye_30_img0.png,S,fire_eye_30_img2.png,对
+FIRE,整图 HOG + 允许平移,fire_eye_31_img0.png,S,fire_eye_31_img1.png,对
+FIRE,整图 HOG + 允许平移,fire_eye_32_img0.png,S,fire_eye_32_img2.png,对
+FIRE,整图 HOG + 允许平移,fire_eye_33_img0.png,S,fire_eye_33_img1.png,对
+FIRE,整图 HOG + 允许平移,fire_eye_34_img0.png,P+S,fire_eye_34_img2.png,对
+FIRE,整图 HOG + 允许平移,fire_eye_35_img0.png,S,fire_eye_35_img1.png,对
+FIRE,整图 HOG + 允许平移,fire_eye_36_img0.png,S,fire_eye_36_img1.png,对
+FIRE,整图 HOG + 允许平移,fire_eye_37_img0.png,S,fire_eye_37_img1.png,对
+FIRE,整图 HOG + 允许平移,fire_eye_38_img0.png,S,fire_eye_38_img1.png,对
+FIRE,整图 HOG + 允许平移,fire_eye_39_img0.png,S,fire_eye_39_img1.png,对
+FIRE,整图 HOG + 允许平移,fire_eye_40_img0.png,S,fire_eye_40_img1.png,对
+FIRE,视盘 HOG + 允许平移,fire_eye_00_img0.png,A,fire_eye_00_img1.png,对
+FIRE,视盘 HOG + 允许平移,fire_eye_01_img0.png,A,fire_eye_01_img3.png,对
+FIRE,视盘 HOG + 允许平移,fire_eye_02_img0.png,A,fire_eye_02_img1.png,对
+FIRE,视盘 HOG + 允许平移,fire_eye_03_img0.png,A+P,fire_eye_03_img3.png,对
+FIRE,视盘 HOG + 允许平移,fire_eye_04_img0.png,A,fire_eye_04_img2.png,对
+FIRE,视盘 HOG + 允许平移,fire_eye_05_img0.png,P,fire_eye_05_img1.png,对
+FIRE,视盘 HOG + 允许平移,fire_eye_06_img0.png,P,fire_eye_06_img1.png,对
+FIRE,视盘 HOG + 允许平移,fire_eye_07_img0.png,P,fire_eye_07_img2.png,对
+FIRE,视盘 HOG + 允许平移,fire_eye_08_img0.png,P,fire_eye_08_img2.png,对
+FIRE,视盘 HOG + 允许平移,fire_eye_09_img0.png,P+S,fire_eye_09_img4.png,对
+FIRE,视盘 HOG + 允许平移,fire_eye_10_img0.png,P,fire_eye_10_img2.png,对
+FIRE,视盘 HOG + 允许平移,fire_eye_11_img0.png,P,fire_eye_11_img1.png,对
+FIRE,视盘 HOG + 允许平移,fire_eye_12_img0.png,P,fire_eye_12_img3.png,对
+FIRE,视盘 HOG + 允许平移,fire_eye_13_img0.png,P,fire_eye_13_img1.png,对
+FIRE,视盘 HOG + 允许平移,fire_eye_14_img0.png,P,fire_eye_28_img1.png,错
+FIRE,视盘 HOG + 允许平移,fire_eye_15_img0.png,P,fire_eye_23_img1.png,错
+FIRE,视盘 HOG + 允许平移,fire_eye_16_img0.png,P,fire_eye_13_img1.png,错
+FIRE,视盘 HOG + 允许平移,fire_eye_17_img0.png,P,fire_eye_17_img1.png,对
+FIRE,视盘 HOG + 允许平移,fire_eye_18_img0.png,P,fire_eye_18_img1.png,对
+FIRE,视盘 HOG + 允许平移,fire_eye_19_img0.png,P,fire_eye_19_img1.png,对
+FIRE,视盘 HOG + 允许平移,fire_eye_20_img0.png,P,fire_eye_20_img1.png,对
+FIRE,视盘 HOG + 允许平移,fire_eye_21_img0.png,P,fire_eye_09_img1.png,错
+FIRE,视盘 HOG + 允许平移,fire_eye_22_img0.png,P,fire_eye_22_img2.png,对
+FIRE,视盘 HOG + 允许平移,fire_eye_23_img0.png,P,fire_eye_23_img1.png,对
+FIRE,视盘 HOG + 允许平移,fire_eye_24_img0.png,P,fire_eye_24_img1.png,对
+FIRE,视盘 HOG + 允许平移,fire_eye_25_img0.png,P,fire_eye_10_img1.png,错
+FIRE,视盘 HOG + 允许平移,fire_eye_26_img0.png,P,fire_eye_26_img1.png,对
+FIRE,视盘 HOG + 允许平移,fire_eye_27_img0.png,P,fire_eye_33_img1.png,错
+FIRE,视盘 HOG + 允许平移,fire_eye_28_img0.png,P,fire_eye_28_img1.png,对
+FIRE,视盘 HOG + 允许平移,fire_eye_29_img0.png,P,fire_eye_29_img4.png,对
+FIRE,视盘 HOG + 允许平移,fire_eye_30_img0.png,S,fire_eye_30_img1.png,对
+FIRE,视盘 HOG + 允许平移,fire_eye_31_img0.png,S,fire_eye_31_img1.png,对
+FIRE,视盘 HOG + 允许平移,fire_eye_32_img0.png,S,fire_eye_32_img2.png,对
+FIRE,视盘 HOG + 允许平移,fire_eye_33_img0.png,S,fire_eye_33_img2.png,对
+FIRE,视盘 HOG + 允许平移,fire_eye_34_img0.png,P+S,fire_eye_34_img2.png,对
+FIRE,视盘 HOG + 允许平移,fire_eye_35_img0.png,S,fire_eye_35_img1.png,对
+FIRE,视盘 HOG + 允许平移,fire_eye_36_img0.png,S,fire_eye_36_img1.png,对
+FIRE,视盘 HOG + 允许平移,fire_eye_37_img0.png,S,fire_eye_37_img1.png,对
+FIRE,视盘 HOG + 允许平移,fire_eye_38_img0.png,S,fire_eye_38_img1.png,对
+FIRE,视盘 HOG + 允许平移,fire_eye_39_img0.png,S,fire_eye_39_img2.png,对
+FIRE,视盘 HOG + 允许平移,fire_eye_40_img0.png,S,fire_eye_40_img1.png,对
+FIRE,最终方案：两者相加,fire_eye_00_img0.png,A,fire_eye_00_img1.png,对
+FIRE,最终方案：两者相加,fire_eye_01_img0.png,A,fire_eye_01_img3.png,对
+FIRE,最终方案：两者相加,fire_eye_02_img0.png,A,fire_eye_02_img1.png,对
+FIRE,最终方案：两者相加,fire_eye_03_img0.png,A+P,fire_eye_03_img3.png,对
+FIRE,最终方案：两者相加,fire_eye_04_img0.png,A,fire_eye_04_img1.png,对
+FIRE,最终方案：两者相加,fire_eye_05_img0.png,P,fire_eye_05_img1.png,对
+FIRE,最终方案：两者相加,fire_eye_06_img0.png,P,fire_eye_06_img1.png,对
+FIRE,最终方案：两者相加,fire_eye_07_img0.png,P,fire_eye_07_img2.png,对
+FIRE,最终方案：两者相加,fire_eye_08_img0.png,P,fire_eye_08_img2.png,对
+FIRE,最终方案：两者相加,fire_eye_09_img0.png,P+S,fire_eye_09_img3.png,对
+FIRE,最终方案：两者相加,fire_eye_10_img0.png,P,fire_eye_10_img2.png,对
+FIRE,最终方案：两者相加,fire_eye_11_img0.png,P,fire_eye_20_img1.png,错
+FIRE,最终方案：两者相加,fire_eye_12_img0.png,P,fire_eye_12_img3.png,对
+FIRE,最终方案：两者相加,fire_eye_13_img0.png,P,fire_eye_13_img1.png,对
+FIRE,最终方案：两者相加,fire_eye_14_img0.png,P,fire_eye_14_img1.png,对
+FIRE,最终方案：两者相加,fire_eye_15_img0.png,P,fire_eye_39_img2.png,错
+FIRE,最终方案：两者相加,fire_eye_16_img0.png,P,fire_eye_13_img1.png,错
+FIRE,最终方案：两者相加,fire_eye_17_img0.png,P,fire_eye_17_img1.png,对
+FIRE,最终方案：两者相加,fire_eye_18_img0.png,P,fire_eye_18_img1.png,对
+FIRE,最终方案：两者相加,fire_eye_19_img0.png,P,fire_eye_19_img1.png,对
+FIRE,最终方案：两者相加,fire_eye_20_img0.png,P,fire_eye_20_img1.png,对
+FIRE,最终方案：两者相加,fire_eye_21_img0.png,P,fire_eye_21_img1.png,对
+FIRE,最终方案：两者相加,fire_eye_22_img0.png,P,fire_eye_22_img2.png,对
+FIRE,最终方案：两者相加,fire_eye_23_img0.png,P,fire_eye_23_img1.png,对
+FIRE,最终方案：两者相加,fire_eye_24_img0.png,P,fire_eye_24_img1.png,对
+FIRE,最终方案：两者相加,fire_eye_25_img0.png,P,fire_eye_10_img3.png,错
+FIRE,最终方案：两者相加,fire_eye_26_img0.png,P,fire_eye_26_img1.png,对
+FIRE,最终方案：两者相加,fire_eye_27_img0.png,P,fire_eye_33_img1.png,错
+FIRE,最终方案：两者相加,fire_eye_28_img0.png,P,fire_eye_28_img1.png,对
+FIRE,最终方案：两者相加,fire_eye_29_img0.png,P,fire_eye_29_img1.png,对
+FIRE,最终方案：两者相加,fire_eye_30_img0.png,S,fire_eye_30_img2.png,对
+FIRE,最终方案：两者相加,fire_eye_31_img0.png,S,fire_eye_31_img1.png,对
+FIRE,最终方案：两者相加,fire_eye_32_img0.png,S,fire_eye_32_img2.png,对
+FIRE,最终方案：两者相加,fire_eye_33_img0.png,S,fire_eye_33_img2.png,对
+FIRE,最终方案：两者相加,fire_eye_34_img0.png,P+S,fire_eye_34_img2.png,对
+FIRE,最终方案：两者相加,fire_eye_35_img0.png,S,fire_eye_35_img1.png,对
+FIRE,最终方案：两者相加,fire_eye_36_img0.png,S,fire_eye_36_img1.png,对
+FIRE,最终方案：两者相加,fire_eye_37_img0.png,S,fire_eye_37_img1.png,对
+FIRE,最终方案：两者相加,fire_eye_38_img0.png,S,fire_eye_38_img1.png,对
+FIRE,最终方案：两者相加,fire_eye_39_img0.png,S,fire_eye_39_img1.png,对
+FIRE,最终方案：两者相加,fire_eye_40_img0.png,S,fire_eye_40_img1.png,对
