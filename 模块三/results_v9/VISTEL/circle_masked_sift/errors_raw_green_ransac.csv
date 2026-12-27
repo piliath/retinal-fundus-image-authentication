@@ -1,0 +1,1 @@
+﻿query_id,gallery_id,query_eye,gallery_eye,label,query_path,gallery_path,baseline,ratio,crosscheck,ransac,inlier_ratio,raw_matches,baseline_norm,ratio_norm,crosscheck_norm,ransac_norm,prediction,error_type
