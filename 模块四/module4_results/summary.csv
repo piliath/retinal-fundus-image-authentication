@@ -1,0 +1,2 @@
+﻿dataset,query_count,gallery_count,rank1,rank5,map,size,prune_length,keypoint_limit
+vistel,1,158,1.0,1.0,1.0,512,24,80

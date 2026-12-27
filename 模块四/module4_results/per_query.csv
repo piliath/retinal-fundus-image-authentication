@@ -1,0 +1,2 @@
+﻿dataset,query_id,true_eye_id,predicted_eye_id,top1_correct,top5_correct,average_precision,best_similarity,query_keypoints,ranking_gap
+vistel,vistel0_left_0,vistel0_left,vistel0_left,1,1,1.0,0.9316096305847168,33,0.08063244819641113
