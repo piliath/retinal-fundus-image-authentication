@@ -1,0 +1,21 @@
+# Python / IDE
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Raw / cleaned image datasets (hosted on ModelScope)
+data_clean/
+FIRE/
+vistel_staff_fundus/
+
+# Large intermediate feature caches
+**/m5_extracted_feats.pt
+*.tmp
+~$*.pptx
+~$*.docx

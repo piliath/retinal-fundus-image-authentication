@@ -1,0 +1,178 @@
+{
+  "Vistel": {
+    "hog_top1": 1.0,
+    "s1_ms_per_q": 0.619,
+    "full_sr80_ms": 100.96,
+    "full_sr90_ms": 319.0,
+    "curve": [
+      {
+        "K": 1,
+        "is_full": false,
+        "stage1_recall": 1.0,
+        "cascade_top1": 1.0,
+        "ms_knn80": 1.26,
+        "ms_knn90": 2.64,
+        "speedup_vs_full80": 80.26,
+        "speedup_vs_full90": 253.59
+      },
+      {
+        "K": 3,
+        "is_full": false,
+        "stage1_recall": 1.0,
+        "cascade_top1": 1.0,
+        "ms_knn80": 2.54,
+        "ms_knn90": 6.68,
+        "speedup_vs_full80": 39.81,
+        "speedup_vs_full90": 125.79
+      },
+      {
+        "K": 5,
+        "is_full": false,
+        "stage1_recall": 1.0,
+        "cascade_top1": 1.0,
+        "ms_knn80": 3.81,
+        "ms_knn90": 10.71,
+        "speedup_vs_full80": 26.47,
+        "speedup_vs_full90": 83.64
+      },
+      {
+        "K": 10,
+        "is_full": false,
+        "stage1_recall": 1.0,
+        "cascade_top1": 1.0,
+        "ms_knn80": 7.01,
+        "ms_knn90": 20.81,
+        "speedup_vs_full80": 14.4,
+        "speedup_vs_full90": 45.51
+      },
+      {
+        "K": 15,
+        "is_full": false,
+        "stage1_recall": 1.0,
+        "cascade_top1": 1.0,
+        "ms_knn80": 10.2,
+        "ms_knn90": 30.9,
+        "speedup_vs_full80": 9.89,
+        "speedup_vs_full90": 31.26
+      },
+      {
+        "K": 20,
+        "is_full": false,
+        "stage1_recall": 1.0,
+        "cascade_top1": 1.0,
+        "ms_knn80": 13.4,
+        "ms_knn90": 41.0,
+        "speedup_vs_full80": 7.54,
+        "speedup_vs_full90": 23.81
+      },
+      {
+        "K": 30,
+        "is_full": false,
+        "stage1_recall": 1.0,
+        "cascade_top1": 1.0,
+        "ms_knn80": 19.79,
+        "ms_knn90": 61.19,
+        "speedup_vs_full80": 5.1,
+        "speedup_vs_full90": 16.12
+      },
+      {
+        "K": 158,
+        "is_full": true,
+        "stage1_recall": 1.0,
+        "cascade_top1": 1.0,
+        "ms_knn80": 101.58,
+        "ms_knn90": 319.62,
+        "speedup_vs_full80": 0.99,
+        "speedup_vs_full90": 3.14
+      }
+    ]
+  },
+  "FIRE_Clean": {
+    "hog_top1": 0.8780487804878049,
+    "s1_ms_per_q": 0.35,
+    "full_sr80_ms": 45.2,
+    "full_sr90_ms": 143.21,
+    "curve": [
+      {
+        "K": 1,
+        "is_full": false,
+        "stage1_recall": 0.8780487804878049,
+        "cascade_top1": 0.8780487804878049,
+        "ms_knn80": 0.91,
+        "ms_knn90": 2.12,
+        "speedup_vs_full80": 49.77,
+        "speedup_vs_full90": 157.69
+      },
+      {
+        "K": 3,
+        "is_full": false,
+        "stage1_recall": 0.8780487804878049,
+        "cascade_top1": 0.8780487804878049,
+        "ms_knn80": 2.02,
+        "ms_knn90": 5.65,
+        "speedup_vs_full80": 22.33,
+        "speedup_vs_full90": 70.75
+      },
+      {
+        "K": 5,
+        "is_full": false,
+        "stage1_recall": 0.9024390243902439,
+        "cascade_top1": 0.9024390243902439,
+        "ms_knn80": 3.14,
+        "ms_knn90": 9.19,
+        "speedup_vs_full80": 14.39,
+        "speedup_vs_full90": 45.61
+      },
+      {
+        "K": 10,
+        "is_full": false,
+        "stage1_recall": 0.9024390243902439,
+        "cascade_top1": 0.9024390243902439,
+        "ms_knn80": 5.93,
+        "ms_knn90": 18.03,
+        "speedup_vs_full80": 7.62,
+        "speedup_vs_full90": 24.15
+      },
+      {
+        "K": 15,
+        "is_full": false,
+        "stage1_recall": 0.9512195121951219,
+        "cascade_top1": 0.9512195121951219,
+        "ms_knn80": 8.72,
+        "ms_knn90": 26.87,
+        "speedup_vs_full80": 5.18,
+        "speedup_vs_full90": 16.42
+      },
+      {
+        "K": 20,
+        "is_full": false,
+        "stage1_recall": 0.9512195121951219,
+        "cascade_top1": 0.9512195121951219,
+        "ms_knn80": 11.51,
+        "ms_knn90": 35.71,
+        "speedup_vs_full80": 3.93,
+        "speedup_vs_full90": 12.44
+      },
+      {
+        "K": 30,
+        "is_full": false,
+        "stage1_recall": 0.9512195121951219,
+        "cascade_top1": 0.9512195121951219,
+        "ms_knn80": 17.09,
+        "ms_knn90": 53.39,
+        "speedup_vs_full80": 2.64,
+        "speedup_vs_full90": 8.38
+      },
+      {
+        "K": 81,
+        "is_full": true,
+        "stage1_recall": 1.0,
+        "cascade_top1": 1.0,
+        "ms_knn80": 45.55,
+        "ms_knn90": 143.56,
+        "speedup_vs_full80": 0.99,
+        "speedup_vs_full90": 3.14
+      }
+    ]
+  }
+}

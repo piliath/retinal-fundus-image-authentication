@@ -9,6 +9,7 @@
 ```text
 模块五/
 ├── README.md                                  # 本说明文档
+├── requirements.txt                           # 模块五运行依赖
 ├── MODULE5_REPORT_V2.md                       # 模块五完整升级版技术报告（含实验 1~8 全量表格）
 ├── src/
 │   ├── clean_loader_m5.py                     # 洁净数据集统一加载器与生物特征指标评估器（Top-1/mAP/AUC/EER/FAR/FRR）
@@ -21,6 +22,7 @@
 │   ├── exp6_unified_cascade.py                # 实验六（升级 C）：接入第 2 章终版 ResNet50 嵌入重测两阶段级联（最高提速 42.5×）
 │   ├── exp7_rotation_curve_and_tta.py         # 实验七（升级 B1）：0°~45° 连续旋转衰减曲线 + 免训练多角度 TTA-3/TTA-5
 │   ├── exp8_rotation_finetune.py              # 实验八（升级 B2）：仅 Vistel Gallery 无泄漏 ±45° 自监督旋转微调与外部 FIRE 验收
+│   ├── eval_hog_cascade.py                    # 实验九（第 4 章终版）：2.1 HOG 粗排 + SuperRetina (knn=0.80) 两阶段级联与开集 FAR/FRR 标定
 │   ├── generate_m5_figures.py                 # v1 绘图脚本
 │   └── generate_m5_figures_v2.py              # v2 统一风格 10 张 300 DPI 高清绘图脚本
 ├── results/
@@ -32,7 +34,9 @@
 │   ├── exp5_recovery_and_mechanism.json       # 第 2 章 5 眼回收、血管命中率/空间熵与挖视盘消融数据
 │   ├── exp6_unified_cascade.json              # 与第 2 章终版口径统一的两阶段级联数据
 │   ├── exp7_rotation_curve_and_tta.json       # 0°~45° 连续旋转曲线与 TTA-3/TTA-5 数据
-│   └── exp8_rotation_finetune.json            # 仅 Vistel 无泄漏旋转微调验收数据
+│   ├── exp8_rotation_finetune.json            # 仅 Vistel 无泄漏旋转微调验收数据
+│   ├── exp9_hog_cascade.json                  # 2.1 HOG 粗排 + SuperRetina (knn=0.80) 终版级联指标（FIRE 95.1% @ 8.7 ms）
+│   └── ch4_fire_score_matrices.npz            # 第 4 章 FIRE 多路线原始分数矩阵（供开集 FAR/FRR 标定）
 ├── weights/
 │   └── SuperRetina_rot_ft.pth                 # 仅在 Vistel Gallery (158 图) 上无泄漏 ±45° 自监督微调后的权重（12 MB）
 └── figures_v2/                                # 10 张 300 DPI 高清汇报配图（详见 MODULE5_REPORT_V2.md）

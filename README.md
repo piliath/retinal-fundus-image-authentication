@@ -170,11 +170,18 @@ retinal-fundus-image-authentication/
 ├── 模块四/                  # 3.2 血管结构关键点（纯 RGB Frangi+Sato 骨架、极坐标与两点 RANSAC）
 │   ├── README_MODULE4.md
 │   └── REPORT_MODULE4.md
-└── 模块五/                  # 3.3 & 4. SuperRetina 复现、自监督旋转微调、两阶段级联与 FAR/FRR 标定
-    ├── src/                 # 推理、压力测试、微调与级联脚本
-    ├── weights/             # 旋转微调权重
-    ├── results/             # 实验指标 JSON 与分数矩阵
-    └── MODULE5_REPORT_V2.md
+├── 模块五/                  # 3.3 & 4. SuperRetina 复现、自监督旋转微调、两阶段级联与 FAR/FRR 标定
+│   ├── src/                 # 推理、压力测试、微调与 HOG/ResNet 级联脚本
+│   ├── weights/             # 旋转微调权重
+│   ├── results/             # 实验指标 JSON 与分数矩阵
+│   ├── requirements.txt     # 模块五运行依赖
+│   └── MODULE5_REPORT_V2.md
+├── 可视化/                  # 最终 62 页 PPT 与课程报告的全部定稿绘图脚本及配图素材
+│   ├── src/                 # PPT 构建脚本（build_ppt_v22.py）与 19 个配图脚本
+│   ├── ppt_assets/          # 最终 PPT 实际引用的 139 个高清素材
+│   └── report_figures/      # 最终课程报告 16 张高清组合配图
+├── 展示PPT/                 # 脱敏版最终汇报 PPT（62 页）与逐页演讲稿（DOCX + MD）
+└── LICENSE                  # MIT 开源许可证
 ```
 
 ### 运行环境与复现步骤

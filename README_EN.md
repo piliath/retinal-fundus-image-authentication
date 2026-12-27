@@ -170,11 +170,18 @@ retinal-fundus-image-authentication/
 ├── 模块四/                  # 3.2 Vascular Keypoints (Pure-RGB Frangi+Sato skeleton, polar hist & 2-pt RANSAC)
 │   ├── README_MODULE4.md
 │   └── REPORT_MODULE4.md
-└── 模块五/                  # 3.3 & 4. SuperRetina reproduction, Rot-FT, two-stage cascade & FAR/FRR calibration
-    ├── src/                 # Inference, stress test, fine-tuning & cascade scripts
-    ├── weights/             # Rotation fine-tuned checkpoint
-    ├── results/             # Metrics JSON & score matrices
-    └── MODULE5_REPORT_V2.md
+├── 模块五/                  # 3.3 & 4. SuperRetina reproduction, Rot-FT, two-stage cascade & FAR/FRR calibration
+│   ├── src/                 # Inference, stress test, fine-tuning & HOG/ResNet cascade scripts
+│   ├── weights/             # Rotation fine-tuned checkpoint
+│   ├── results/             # Metrics JSON & score matrices
+│   ├── requirements.txt     # Module 5 dependencies
+│   └── MODULE5_REPORT_V2.md
+├── 可视化/                  # Final 62-slide PPT & report figure generation scripts and assets
+│   ├── src/                 # Final PPT builder (build_ppt_v22.py) & 19 figure scripts
+│   ├── ppt_assets/          # 139 active high-DPI assets used in the final deck
+│   └── report_figures/      # 16 composite high-DPI report figures
+├── 展示PPT/                 # Anonymized final presentation deck (62 slides) & speaker notes (DOCX + MD)
+└── LICENSE                  # MIT License
 ```
 
 ### Environment & Reproduction
