@@ -5,12 +5,11 @@
 </p>
 
 <p align="center">
-  <a href="https://www.modelscope.cn/datasets/Lihuahua2022/retinal-fundus-image-authentication">
-    <img src="https://img.shields.io/badge/Dataset-ModelScope-624AFF?style=flat-square" alt="ModelScope Dataset"/>
-  </a>
+  <a href="https://www.modelscope.cn/datasets/Lihuahua2022/retinal-fundus-image-authentication"><img src="https://img.shields.io/badge/Dataset-ModelScope-624AFF?style=flat-square" alt="ModelScope Dataset"/></a>
   <img src="https://img.shields.io/badge/Python-3.12-3776AB?style=flat-square" alt="Python"/>
   <img src="https://img.shields.io/badge/PyTorch-2.11%20%7C%20CUDA%2012.8-EE4C2C?style=flat-square" alt="PyTorch"/>
   <img src="https://img.shields.io/badge/Benchmark-Vistel%20%26%20FIRE-1F2937?style=flat-square" alt="Benchmark"/>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-22C55E?style=flat-square" alt="License: MIT"/></a>
 </p>
 
 ## Overview
