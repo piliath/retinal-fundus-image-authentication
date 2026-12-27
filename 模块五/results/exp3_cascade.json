@@ -1,0 +1,166 @@
+{
+  "Vistel": {
+    "Q": 40,
+    "G": 158,
+    "coarse_only_top1": 0.8,
+    "coarse_extract_ms_per_img": 54.46,
+    "sr_ms_per_pair": 2.019,
+    "full_sr_match_ms_per_query": 319.0,
+    "curve": [
+      {
+        "K": 1,
+        "is_full": false,
+        "stage1_recall_at_K": 0.8,
+        "cascade_top1": 0.8,
+        "pair_reduction_pct": 99.4,
+        "match_ms_per_query": 2.04,
+        "match_speedup_x": 156.06
+      },
+      {
+        "K": 3,
+        "is_full": false,
+        "stage1_recall_at_K": 0.85,
+        "cascade_top1": 0.85,
+        "pair_reduction_pct": 98.1,
+        "match_ms_per_query": 6.08,
+        "match_speedup_x": 52.45
+      },
+      {
+        "K": 5,
+        "is_full": false,
+        "stage1_recall_at_K": 0.875,
+        "cascade_top1": 0.875,
+        "pair_reduction_pct": 96.8,
+        "match_ms_per_query": 10.12,
+        "match_speedup_x": 31.52
+      },
+      {
+        "K": 10,
+        "is_full": false,
+        "stage1_recall_at_K": 0.95,
+        "cascade_top1": 0.95,
+        "pair_reduction_pct": 93.7,
+        "match_ms_per_query": 20.21,
+        "match_speedup_x": 15.78
+      },
+      {
+        "K": 15,
+        "is_full": false,
+        "stage1_recall_at_K": 0.95,
+        "cascade_top1": 0.95,
+        "pair_reduction_pct": 90.5,
+        "match_ms_per_query": 30.31,
+        "match_speedup_x": 10.52
+      },
+      {
+        "K": 20,
+        "is_full": false,
+        "stage1_recall_at_K": 0.95,
+        "cascade_top1": 0.95,
+        "pair_reduction_pct": 87.3,
+        "match_ms_per_query": 40.4,
+        "match_speedup_x": 7.9
+      },
+      {
+        "K": 30,
+        "is_full": false,
+        "stage1_recall_at_K": 0.95,
+        "cascade_top1": 0.95,
+        "pair_reduction_pct": 81.0,
+        "match_ms_per_query": 60.59,
+        "match_speedup_x": 5.26
+      },
+      {
+        "K": 158,
+        "is_full": true,
+        "stage1_recall_at_K": 1.0,
+        "cascade_top1": 1.0,
+        "pair_reduction_pct": 0.0,
+        "match_ms_per_query": 319.03,
+        "match_speedup_x": 1.0
+      }
+    ]
+  },
+  "FIRE_Clean": {
+    "Q": 41,
+    "G": 81,
+    "coarse_only_top1": 0.5365853658536586,
+    "coarse_extract_ms_per_img": 116.09,
+    "sr_ms_per_pair": 1.768,
+    "full_sr_match_ms_per_query": 143.17,
+    "curve": [
+      {
+        "K": 1,
+        "is_full": false,
+        "stage1_recall_at_K": 0.5365853658536586,
+        "cascade_top1": 0.5365853658536586,
+        "pair_reduction_pct": 98.8,
+        "match_ms_per_query": 1.79,
+        "match_speedup_x": 79.9
+      },
+      {
+        "K": 3,
+        "is_full": false,
+        "stage1_recall_at_K": 0.7317073170731707,
+        "cascade_top1": 0.7317073170731707,
+        "pair_reduction_pct": 96.3,
+        "match_ms_per_query": 5.33,
+        "match_speedup_x": 26.88
+      },
+      {
+        "K": 5,
+        "is_full": false,
+        "stage1_recall_at_K": 0.7560975609756098,
+        "cascade_top1": 0.7560975609756098,
+        "pair_reduction_pct": 93.8,
+        "match_ms_per_query": 8.86,
+        "match_speedup_x": 16.16
+      },
+      {
+        "K": 10,
+        "is_full": false,
+        "stage1_recall_at_K": 0.8292682926829268,
+        "cascade_top1": 0.8292682926829268,
+        "pair_reduction_pct": 87.7,
+        "match_ms_per_query": 17.7,
+        "match_speedup_x": 8.09
+      },
+      {
+        "K": 15,
+        "is_full": false,
+        "stage1_recall_at_K": 0.8780487804878049,
+        "cascade_top1": 0.8780487804878049,
+        "pair_reduction_pct": 81.5,
+        "match_ms_per_query": 26.54,
+        "match_speedup_x": 5.4
+      },
+      {
+        "K": 20,
+        "is_full": false,
+        "stage1_recall_at_K": 0.8780487804878049,
+        "cascade_top1": 0.8780487804878049,
+        "pair_reduction_pct": 75.3,
+        "match_ms_per_query": 35.38,
+        "match_speedup_x": 4.05
+      },
+      {
+        "K": 30,
+        "is_full": false,
+        "stage1_recall_at_K": 0.8780487804878049,
+        "cascade_top1": 0.8780487804878049,
+        "pair_reduction_pct": 63.0,
+        "match_ms_per_query": 53.05,
+        "match_speedup_x": 2.7
+      },
+      {
+        "K": 81,
+        "is_full": true,
+        "stage1_recall_at_K": 1.0,
+        "cascade_top1": 1.0,
+        "pair_reduction_pct": 0.0,
+        "match_ms_per_query": 143.2,
+        "match_speedup_x": 1.0
+      }
+    ]
+  }
+}

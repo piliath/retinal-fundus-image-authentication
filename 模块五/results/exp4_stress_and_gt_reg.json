@@ -1,0 +1,104 @@
+{
+  "gt_registration": {
+    "sp_gclahe_homo": {
+      "label": "SuperPoint (Green+CLAHE) + RANSAC-H",
+      "S": 0.9482,
+      "P": 0.4408,
+      "A": 0.7543,
+      "mAUC": 0.7144,
+      "acc_25px": 0.9774,
+      "median_err_px": 2.95,
+      "failed": 0
+    },
+    "sr_v2_affine": {
+      "label": "SuperRetina V2 + RANSAC-Affine",
+      "S": 0.9386,
+      "P": 0.3475,
+      "A": 0.7629,
+      "mAUC": 0.683,
+      "acc_25px": 0.9925,
+      "median_err_px": 3.38,
+      "failed": 0
+    },
+    "sr_v3_homo": {
+      "label": "SuperRetina V3 + RANSAC-Homography",
+      "S": 0.942,
+      "P": 0.4992,
+      "A": 0.7686,
+      "mAUC": 0.7366,
+      "acc_25px": 1.0,
+      "median_err_px": 3.2,
+      "failed": 0
+    }
+  },
+  "stress_test": {
+    "blur_s6": {
+      "label": "严重失焦模糊 (Blur σ=18@2912)",
+      "SuperPoint": {
+        "top1": 0.8048780487804879,
+        "mAP": 0.8328336480252694,
+        "eer": 0.07623456790123456,
+        "gen_mean": 8.925925925925926,
+        "gen_min": 0.0
+      },
+      "SuperRetina": {
+        "top1": 1.0,
+        "mAP": 1.0,
+        "eer": 0.0,
+        "gen_mean": 88.30864197530865,
+        "gen_min": 13.0
+      }
+    },
+    "dark_noise": {
+      "label": "严重暗光+噪声 (0.25×亮度+噪声)",
+      "SuperPoint": {
+        "top1": 0.7317073170731707,
+        "mAP": 0.7686251231326472,
+        "eer": 0.15185185185185185,
+        "gen_mean": 8.604938271604938,
+        "gen_min": 0.0
+      },
+      "SuperRetina": {
+        "top1": 1.0,
+        "mAP": 1.0,
+        "eer": 0.0,
+        "gen_mean": 94.93827160493827,
+        "gen_min": 12.0
+      }
+    },
+    "rot_30": {
+      "label": "大角度歪斜 (旋转 +30°)",
+      "SuperPoint": {
+        "top1": 1.0,
+        "mAP": 0.9953542392566783,
+        "eer": 0.008950617283950617,
+        "gen_mean": 46.23456790123457,
+        "gen_min": 4.0
+      },
+      "SuperRetina": {
+        "top1": 0.17073170731707318,
+        "mAP": 0.21136081387860417,
+        "eer": 0.3625,
+        "gen_mean": 5.407407407407407,
+        "gen_min": 4.0
+      }
+    },
+    "rot_45": {
+      "label": "极端旋转 (旋转 +45°)",
+      "SuperPoint": {
+        "top1": 0.6585365853658537,
+        "mAP": 0.6330724405444336,
+        "eer": 0.16342592592592592,
+        "gen_mean": 7.716049382716049,
+        "gen_min": 0.0
+      },
+      "SuperRetina": {
+        "top1": 0.04878048780487805,
+        "mAP": 0.13148441057175722,
+        "eer": 0.44891975308641974,
+        "gen_mean": 4.419753086419753,
+        "gen_min": 0.0
+      }
+    }
+  }
+}

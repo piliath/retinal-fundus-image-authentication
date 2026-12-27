@@ -1,0 +1,211 @@
+{
+  "train_protocol": "Self-supervised ±45° rotation equivariance + official triplet_margin_loss_gor on Vistel Gallery ONLY (158 imgs, 0 Vistel Query, 0 FIRE)",
+  "train_history": [
+    {
+      "epoch": 1,
+      "loss_desc": 0.4732,
+      "loss_det": 0.0295
+    },
+    {
+      "epoch": 2,
+      "loss_desc": 0.4484,
+      "loss_det": 0.0315
+    },
+    {
+      "epoch": 3,
+      "loss_desc": 0.4214,
+      "loss_det": 0.031
+    },
+    {
+      "epoch": 4,
+      "loss_desc": 0.4112,
+      "loss_det": 0.0305
+    },
+    {
+      "epoch": 5,
+      "loss_desc": 0.3935,
+      "loss_det": 0.0294
+    },
+    {
+      "epoch": 6,
+      "loss_desc": 0.3953,
+      "loss_det": 0.0293
+    },
+    {
+      "epoch": 7,
+      "loss_desc": 0.3974,
+      "loss_det": 0.0306
+    },
+    {
+      "epoch": 8,
+      "loss_desc": 0.3803,
+      "loss_det": 0.0296
+    },
+    {
+      "epoch": 9,
+      "loss_desc": 0.3828,
+      "loss_det": 0.0293
+    },
+    {
+      "epoch": 10,
+      "loss_desc": 0.3908,
+      "loss_det": 0.0311
+    },
+    {
+      "epoch": 11,
+      "loss_desc": 0.3488,
+      "loss_det": 0.0261
+    },
+    {
+      "epoch": 12,
+      "loss_desc": 0.3923,
+      "loss_det": 0.032
+    },
+    {
+      "epoch": 13,
+      "loss_desc": 0.3514,
+      "loss_det": 0.0267
+    },
+    {
+      "epoch": 14,
+      "loss_desc": 0.3739,
+      "loss_det": 0.0295
+    },
+    {
+      "epoch": 15,
+      "loss_desc": 0.3723,
+      "loss_det": 0.0304
+    },
+    {
+      "epoch": 16,
+      "loss_desc": 0.3755,
+      "loss_det": 0.0301
+    },
+    {
+      "epoch": 17,
+      "loss_desc": 0.367,
+      "loss_det": 0.0291
+    },
+    {
+      "epoch": 18,
+      "loss_desc": 0.3615,
+      "loss_det": 0.0284
+    }
+  ],
+  "vistel_clean": {
+    "top1": 1.0,
+    "mAP": 1.0,
+    "eer": 0.0,
+    "gen_mean": 280.46835443037975,
+    "gen_min": 47.0,
+    "imp_max": 6.0
+  },
+  "fire_rotation_curve": [
+    {
+      "angle": 0,
+      "sec": 6.97,
+      "top1": 1.0,
+      "mAP": 1.0,
+      "eer": 0.0,
+      "gen_mean": 208.8395061728395,
+      "gen_min": 17.0,
+      "imp_max": 6.0
+    },
+    {
+      "angle": 5,
+      "sec": 7.49,
+      "top1": 1.0,
+      "mAP": 1.0,
+      "eer": 0.0,
+      "gen_mean": 204.2716049382716,
+      "gen_min": 16.0,
+      "imp_max": 5.0
+    },
+    {
+      "angle": 10,
+      "sec": 7.44,
+      "top1": 1.0,
+      "mAP": 1.0,
+      "eer": 0.0,
+      "gen_mean": 193.35802469135803,
+      "gen_min": 16.0,
+      "imp_max": 5.0
+    },
+    {
+      "angle": 15,
+      "sec": 7.53,
+      "top1": 1.0,
+      "mAP": 1.0,
+      "eer": 0.0,
+      "gen_mean": 177.64197530864197,
+      "gen_min": 6.0,
+      "imp_max": 5.0
+    },
+    {
+      "angle": 20,
+      "sec": 6.41,
+      "top1": 1.0,
+      "mAP": 1.0,
+      "eer": 0.006481481481481481,
+      "gen_mean": 152.41975308641975,
+      "gen_min": 4.0,
+      "imp_max": 5.0
+    },
+    {
+      "angle": 25,
+      "sec": 7.03,
+      "top1": 1.0,
+      "mAP": 1.0,
+      "eer": 0.004783950617283951,
+      "gen_mean": 118.50617283950618,
+      "gen_min": 4.0,
+      "imp_max": 4.0
+    },
+    {
+      "angle": 30,
+      "sec": 7.31,
+      "top1": 1.0,
+      "mAP": 1.0,
+      "eer": 0.011882716049382715,
+      "gen_mean": 76.14814814814815,
+      "gen_min": 0.0,
+      "imp_max": 5.0
+    },
+    {
+      "angle": 45,
+      "sec": 7.66,
+      "top1": 0.6097560975609756,
+      "mAP": 0.6159641006186143,
+      "eer": 0.1955246913580247,
+      "gen_mean": 4.851851851851852,
+      "gen_min": 0.0,
+      "imp_max": 4.0
+    }
+  ],
+  "fire_stress_other": {
+    "blur_s18": {
+      "top1": 0.926829268292683,
+      "mAP": 0.9109464314180958,
+      "eer": 0.04351851851851852,
+      "gen_mean": 16.135802469135804,
+      "gen_min": 0.0,
+      "imp_max": 4.0
+    },
+    "dark_noise": {
+      "top1": 1.0,
+      "mAP": 1.0,
+      "eer": 0.00632716049382716,
+      "gen_mean": 70.77777777777777,
+      "gen_min": 0.0,
+      "imp_max": 4.0
+    }
+  },
+  "fire_133_gt_reg": {
+    "S": 0.9425,
+    "P": 0.4667,
+    "A": 0.76,
+    "mAUC": 0.7231,
+    "acc_25px": 0.9925,
+    "median_err_px": 3.19
+  }
+}

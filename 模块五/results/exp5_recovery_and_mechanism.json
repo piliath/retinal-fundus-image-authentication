@@ -1,0 +1,190 @@
+{
+  "ch2_five_eyes": [
+    {
+      "eye_id": "fire_eye_11",
+      "ch2_failure_reason": "视盘拍偏/出画",
+      "query_id": "fire_eye_11_img0",
+      "query_path": "C:\\Users\\lidi1\\Desktop\\计算机视觉\\大作业\\project\\data_clean\\fire\\clean_split\\query\\fire_eye_11_img0.png",
+      "best_true_gallery_id": "fire_eye_11_img1",
+      "best_true_gallery_path": "C:\\Users\\lidi1\\Desktop\\计算机视觉\\大作业\\project\\data_clean\\fire\\clean_split\\gallery\\fire_eye_11_img1.png",
+      "sr_v3_rank": 1,
+      "sr_v3_true_inliers": 160,
+      "sr_v3_max_imp_inliers": 8,
+      "sr_v3_margin": 152,
+      "sr_v3_snr": 20.0,
+      "sp_gclahe_rank": 1,
+      "sp_gclahe_true_inliers": 70,
+      "sp_gclahe_max_imp_inliers": 5
+    },
+    {
+      "eye_id": "fire_eye_15",
+      "ch2_failure_reason": "视盘拍偏/出画",
+      "query_id": "fire_eye_15_img0",
+      "query_path": "C:\\Users\\lidi1\\Desktop\\计算机视觉\\大作业\\project\\data_clean\\fire\\clean_split\\query\\fire_eye_15_img0.png",
+      "best_true_gallery_id": "fire_eye_15_img1",
+      "best_true_gallery_path": "C:\\Users\\lidi1\\Desktop\\计算机视觉\\大作业\\project\\data_clean\\fire\\clean_split\\gallery\\fire_eye_15_img1.png",
+      "sr_v3_rank": 1,
+      "sr_v3_true_inliers": 233,
+      "sr_v3_max_imp_inliers": 6,
+      "sr_v3_margin": 227,
+      "sr_v3_snr": 38.83,
+      "sp_gclahe_rank": 1,
+      "sp_gclahe_true_inliers": 207,
+      "sp_gclahe_max_imp_inliers": 4
+    },
+    {
+      "eye_id": "fire_eye_16",
+      "ch2_failure_reason": "视盘完全出画",
+      "query_id": "fire_eye_16_img0",
+      "query_path": "C:\\Users\\lidi1\\Desktop\\计算机视觉\\大作业\\project\\data_clean\\fire\\clean_split\\query\\fire_eye_16_img0.png",
+      "best_true_gallery_id": "fire_eye_16_img1",
+      "best_true_gallery_path": "C:\\Users\\lidi1\\Desktop\\计算机视觉\\大作业\\project\\data_clean\\fire\\clean_split\\gallery\\fire_eye_16_img1.png",
+      "sr_v3_rank": 1,
+      "sr_v3_true_inliers": 122,
+      "sr_v3_max_imp_inliers": 9,
+      "sr_v3_margin": 113,
+      "sr_v3_snr": 13.56,
+      "sp_gclahe_rank": 1,
+      "sp_gclahe_true_inliers": 57,
+      "sp_gclahe_max_imp_inliers": 8
+    },
+    {
+      "eye_id": "fire_eye_27",
+      "ch2_failure_reason": "视盘完全出画",
+      "query_id": "fire_eye_27_img0",
+      "query_path": "C:\\Users\\lidi1\\Desktop\\计算机视觉\\大作业\\project\\data_clean\\fire\\clean_split\\query\\fire_eye_27_img0.png",
+      "best_true_gallery_id": "fire_eye_27_img1",
+      "best_true_gallery_path": "C:\\Users\\lidi1\\Desktop\\计算机视觉\\大作业\\project\\data_clean\\fire\\clean_split\\gallery\\fire_eye_27_img1.png",
+      "sr_v3_rank": 1,
+      "sr_v3_true_inliers": 191,
+      "sr_v3_max_imp_inliers": 10,
+      "sr_v3_margin": 181,
+      "sr_v3_snr": 19.1,
+      "sp_gclahe_rank": 1,
+      "sp_gclahe_true_inliers": 139,
+      "sp_gclahe_max_imp_inliers": 6
+    },
+    {
+      "eye_id": "fire_eye_25",
+      "ch2_failure_reason": "明暗反差过大",
+      "query_id": "fire_eye_25_img0",
+      "query_path": "C:\\Users\\lidi1\\Desktop\\计算机视觉\\大作业\\project\\data_clean\\fire\\clean_split\\query\\fire_eye_25_img0.png",
+      "best_true_gallery_id": "fire_eye_25_img1",
+      "best_true_gallery_path": "C:\\Users\\lidi1\\Desktop\\计算机视觉\\大作业\\project\\data_clean\\fire\\clean_split\\gallery\\fire_eye_25_img1.png",
+      "sr_v3_rank": 1,
+      "sr_v3_true_inliers": 165,
+      "sr_v3_max_imp_inliers": 8,
+      "sr_v3_margin": 157,
+      "sr_v3_snr": 20.62,
+      "sp_gclahe_rank": 1,
+      "sp_gclahe_true_inliers": 80,
+      "sp_gclahe_max_imp_inliers": 6
+    }
+  ],
+  "mechanism_vistel": {
+    "SIFT_improved": {
+      "avg_kps": 908.2,
+      "vessel_hit_3px_pct": 81.7,
+      "vessel_hit_5px_pct": 90.1,
+      "in_od_pct": 11.1,
+      "extra_od_pct": 88.9,
+      "spatial_entropy_0to1": 0.8881
+    },
+    "SuperPoint_gclahe": {
+      "avg_kps": 322.2,
+      "vessel_hit_3px_pct": 92.7,
+      "vessel_hit_5px_pct": 94.1,
+      "in_od_pct": 11.4,
+      "extra_od_pct": 88.6,
+      "spatial_entropy_0to1": 0.9502
+    },
+    "SuperRetina_official": {
+      "avg_kps": 476.7,
+      "vessel_hit_3px_pct": 74.9,
+      "vessel_hit_5px_pct": 77.0,
+      "in_od_pct": 5.1,
+      "extra_od_pct": 94.9,
+      "spatial_entropy_0to1": 0.9868
+    }
+  },
+  "od_mask_ablation": {
+    "mask_od_1.0x_r10pct": {
+      "radius_frac": 0.1,
+      "SuperRetina_V3": {
+        "Vistel": {
+          "top1": 1.0,
+          "mAP": 1.0,
+          "eer": 0.0,
+          "gen_mean": 289.99367088607596,
+          "gen_min": 56.0,
+          "imp_max": 11.0
+        },
+        "FIRE_Clean": {
+          "top1": 1.0,
+          "mAP": 1.0,
+          "eer": 0.0,
+          "gen_mean": 221.64197530864197,
+          "gen_min": 54.0,
+          "imp_max": 11.0
+        }
+      },
+      "SuperPoint_gclahe": {
+        "Vistel": {
+          "top1": 1.0,
+          "mAP": 1.0,
+          "eer": 0.0,
+          "gen_mean": 190.5632911392405,
+          "gen_min": 25.0,
+          "imp_max": 16.0
+        },
+        "FIRE_Clean": {
+          "top1": 1.0,
+          "mAP": 1.0,
+          "eer": 0.0,
+          "gen_mean": 155.0,
+          "gen_min": 26.0,
+          "imp_max": 13.0
+        }
+      }
+    },
+    "mask_od_1.5x_r15pct": {
+      "radius_frac": 0.15,
+      "SuperRetina_V3": {
+        "Vistel": {
+          "top1": 1.0,
+          "mAP": 1.0,
+          "eer": 0.0,
+          "gen_mean": 264.95569620253167,
+          "gen_min": 36.0,
+          "imp_max": 12.0
+        },
+        "FIRE_Clean": {
+          "top1": 1.0,
+          "mAP": 1.0,
+          "eer": 0.0,
+          "gen_mean": 196.90123456790124,
+          "gen_min": 43.0,
+          "imp_max": 10.0
+        }
+      },
+      "SuperPoint_gclahe": {
+        "Vistel": {
+          "top1": 1.0,
+          "mAP": 1.0,
+          "eer": 0.0,
+          "gen_mean": 180.2405063291139,
+          "gen_min": 22.0,
+          "imp_max": 16.0
+        },
+        "FIRE_Clean": {
+          "top1": 1.0,
+          "mAP": 1.0,
+          "eer": 0.0,
+          "gen_mean": 142.01234567901236,
+          "gen_min": 21.0,
+          "imp_max": 13.0
+        }
+      }
+    }
+  }
+}

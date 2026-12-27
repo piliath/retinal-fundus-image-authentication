@@ -1,0 +1,3764 @@
+{
+  "vistel0_left_0.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.5198498896247241,
+      "y0": 0.3921324503311258,
+      "x0": 0.16363796909492273,
+      "x1": 0.2773863134657837
+    },
+    "fovea": {
+      "y": 0.531823399558499,
+      "x": 0.6241192052980132
+    },
+    "height": 1812,
+    "orig_name": "vistel0_left_0.jpg",
+    "eye_id": "vistel0_left",
+    "split": "query",
+    "od_fovea_angle_deg": 10.641,
+    "od_diam_ratio": 0.1207
+  },
+  "vistel0_left_1.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.5233421633554085,
+      "y0": 0.39313024282560705,
+      "x0": 0.6460706401766003,
+      "x1": 0.7608167770419425
+    },
+    "fovea": {
+      "y": 0.5025825361785626,
+      "x": 1.0360412067696836
+    },
+    "height": 1812,
+    "orig_name": "vistel0_left_1.jpg",
+    "eye_id": "vistel0_left",
+    "split": "gallery",
+    "od_fovea_angle_deg": 7.595,
+    "od_diam_ratio": 0.1225
+  },
+  "vistel0_right_0.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.5198498896247241,
+      "y0": 0.39313024282560705,
+      "x0": 0.7253951434878587,
+      "x1": 0.8341545253863134
+    },
+    "fovea": {
+      "y": 0.5218454746136866,
+      "x": 0.34947682119205303
+    },
+    "height": 1812,
+    "orig_name": "vistel0_right_0.jpg",
+    "eye_id": "vistel0_right",
+    "split": "query",
+    "od_fovea_angle_deg": -8.636,
+    "od_diam_ratio": 0.1177
+  },
+  "vistel0_right_1.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.5593818984547462,
+      "y0": 0.438016004415011,
+      "x0": 0.8465645695364239,
+      "x1": 0.9459547461368653
+    },
+    "fovea": {
+      "y": 0.5603807947019868,
+      "x": 0.4867121964679912
+    },
+    "height": 1812,
+    "orig_name": "vistel0_right_1.jpg",
+    "eye_id": "vistel0_right",
+    "split": "gallery",
+    "od_fovea_angle_deg": -8.565,
+    "od_diam_ratio": 0.1104
+  },
+  "vistel10_left_0.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.5843543046357615,
+      "y0": 0.4230325607064018,
+      "x0": 0.1498344370860927,
+      "x1": 0.29067880794701983
+    },
+    "fovea": {
+      "y": 0.5488934878587196,
+      "x": 0.604332229580574
+    },
+    "height": 1812,
+    "orig_name": "vistel10_left_0.jpg",
+    "eye_id": "vistel10_left",
+    "split": "query",
+    "od_fovea_angle_deg": 6.712,
+    "od_diam_ratio": 0.1511
+  },
+  "vistel10_left_1.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.5968405077262694,
+      "y0": 0.4370171081677704,
+      "x0": 0.17380794701986754,
+      "x1": 0.31515176600441497
+    },
+    "fovea": {
+      "y": 0.5638769315673289,
+      "x": 0.6268073951434878
+    },
+    "height": 1812,
+    "orig_name": "vistel10_left_1.jpg",
+    "eye_id": "vistel10_left",
+    "split": "gallery",
+    "od_fovea_angle_deg": 7.001,
+    "od_diam_ratio": 0.1506
+  },
+  "vistel10_left_2.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.6003366445916114,
+      "y0": 0.44301048565121415,
+      "x0": 0.051942604856512135,
+      "x1": 0.1832974613686534
+    },
+    "fovea": {
+      "y": 0.58160733995585,
+      "x": 0.4909575055187638
+    },
+    "height": 1812,
+    "orig_name": "vistel10_left_2.jpg",
+    "eye_id": "vistel10_left",
+    "split": "gallery",
+    "od_fovea_angle_deg": 9.12,
+    "od_diam_ratio": 0.1443
+  },
+  "vistel10_left_3.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.5773620309050772,
+      "y0": 0.4200358719646799,
+      "x0": 0.16132174392935983,
+      "x1": 0.302166114790287
+    },
+    "fovea": {
+      "y": 0.5536382450331125,
+      "x": 0.6128228476821193
+    },
+    "height": 1812,
+    "orig_name": "vistel10_left_3.jpg",
+    "eye_id": "vistel10_left",
+    "split": "gallery",
+    "od_fovea_angle_deg": 8.204,
+    "od_diam_ratio": 0.1491
+  },
+  "vistel10_left_4.png": {
+    "width": 1814,
+    "optic": {
+      "y1": 0.6672635060639471,
+      "y0": 0.5089382579933848,
+      "x0": 0.2282480705622933,
+      "x1": 0.37258875413450937
+    },
+    "fovea": {
+      "y": 0.6477850055126791,
+      "x": 0.6809983461962513
+    },
+    "height": 1814,
+    "orig_name": "vistel10_left_4.jpg",
+    "eye_id": "vistel10_left",
+    "split": "gallery",
+    "od_fovea_angle_deg": 8.913,
+    "od_diam_ratio": 0.1513
+  },
+  "vistel10_right_0.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.5548868653421634,
+      "y0": 0.391067880794702,
+      "x0": 0.6822461368653422,
+      "x1": 0.8185954746136865
+    },
+    "fovea": {
+      "y": 0.5453973509933775,
+      "x": 0.35385899558498896
+    },
+    "height": 1812,
+    "orig_name": "vistel10_right_0.jpg",
+    "eye_id": "vistel10_right",
+    "split": "query",
+    "od_fovea_angle_deg": -10.349,
+    "od_diam_ratio": 0.1501
+  },
+  "vistel10_right_1.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.5698703090507726,
+      "y0": 0.41204470198675497,
+      "x0": 0.6907367549668875,
+      "x1": 0.822591059602649
+    },
+    "fovea": {
+      "y": 0.5496426600441501,
+      "x": 0.3591032008830022
+    },
+    "height": 1812,
+    "orig_name": "vistel10_right_1.jpg",
+    "eye_id": "vistel10_right",
+    "split": "gallery",
+    "od_fovea_angle_deg": -8.397,
+    "od_diam_ratio": 0.1448
+  },
+  "vistel10_right_2.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.46948123620309046,
+      "y0": 0.31515176600441497,
+      "x0": 0.6462858719646799,
+      "x1": 0.7811368653421634
+    },
+    "fovea": {
+      "y": 0.47372654525386315,
+      "x": 0.3166501103752759
+    },
+    "height": 1812,
+    "orig_name": "vistel10_right_2.jpg",
+    "eye_id": "vistel10_right",
+    "split": "gallery",
+    "od_fovea_angle_deg": -11.587,
+    "od_diam_ratio": 0.1446
+  },
+  "vistel10_right_3.png": {
+    "width": 1810,
+    "optic": {
+      "y1": 0.6093259668508286,
+      "y0": 0.452,
+      "x0": 0.6977281767955801,
+      "x1": 0.8320795580110496
+    },
+    "fovea": {
+      "y": 0.6155690607734806,
+      "x": 0.36759337016574584
+    },
+    "height": 1810,
+    "orig_name": "vistel10_right_3.jpg",
+    "eye_id": "vistel10_right",
+    "split": "gallery",
+    "od_fovea_angle_deg": -12.063,
+    "od_diam_ratio": 0.1458
+  },
+  "vistel10_right_4.png": {
+    "width": 1810,
+    "optic": {
+      "y1": 0.5309127071823204,
+      "y0": 0.37558453038674033,
+      "x0": 0.7741436464088398,
+      "x1": 0.9015027624309392
+    },
+    "fovea": {
+      "y": 0.5404022099447514,
+      "x": 0.44750497237569065
+    },
+    "height": 1810,
+    "orig_name": "vistel10_right_4.jpg",
+    "eye_id": "vistel10_right",
+    "split": "gallery",
+    "od_fovea_angle_deg": -12.587,
+    "od_diam_ratio": 0.1413
+  },
+  "vistel13_left_0.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.5388079470198676,
+      "y0": 0.37317439293598237,
+      "x0": 0.1496688741721854,
+      "x1": 0.28536865342163353
+    },
+    "fovea": {
+      "y": 0.537560706401766,
+      "x": 0.6258653421633554
+    },
+    "height": 1812,
+    "orig_name": "vistel13_left_0.jpg",
+    "eye_id": "vistel13_left",
+    "split": "query",
+    "od_fovea_angle_deg": 11.296,
+    "od_diam_ratio": 0.1507
+  },
+  "vistel13_left_1.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.5712891832229581,
+      "y0": 0.4141368653421633,
+      "x0": 0.0523841059602649,
+      "x1": 0.1741147902869757
+    },
+    "fovea": {
+      "y": 0.5535783664459162,
+      "x": 0.5148609271523179
+    },
+    "height": 1812,
+    "orig_name": "vistel13_left_1.jpg",
+    "eye_id": "vistel13_left",
+    "split": "gallery",
+    "od_fovea_angle_deg": 8.618,
+    "od_diam_ratio": 0.1394
+  },
+  "vistel13_left_2.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.576862582781457,
+      "y0": 0.41903697571743925,
+      "x0": 0.11986754966887417,
+      "x1": 0.2477262693156733
+    },
+    "fovea": {
+      "y": 0.5686216887417218,
+      "x": 0.5806084437086093
+    },
+    "height": 1812,
+    "orig_name": "vistel13_left_2.jpg",
+    "eye_id": "vistel13_left",
+    "split": "gallery",
+    "od_fovea_angle_deg": 10.098,
+    "od_diam_ratio": 0.1428
+  },
+  "vistel13_right_0.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.6006710816777041,
+      "y0": 0.4330419426048565,
+      "x0": 0.694962472406181,
+      "x1": 0.8321589403973509
+    },
+    "fovea": {
+      "y": 0.5410529801324504,
+      "x": 0.3524701986754967
+    },
+    "height": 1812,
+    "orig_name": "vistel13_right_0.jpg",
+    "eye_id": "vistel13_right",
+    "split": "query",
+    "od_fovea_angle_deg": -3.368,
+    "od_diam_ratio": 0.1524
+  },
+  "vistel13_right_1.png": {
+    "width": 1814,
+    "optic": {
+      "y1": 0.6266152149944874,
+      "y0": 0.4654713340683572,
+      "x0": 0.823180815876516,
+      "x1": 0.945909592061742
+    },
+    "fovea": {
+      "y": 0.5782221609702315,
+      "x": 0.4866744762954796
+    },
+    "height": 1814,
+    "orig_name": "vistel13_right_1.jpg",
+    "eye_id": "vistel13_right",
+    "split": "gallery",
+    "od_fovea_angle_deg": -4.624,
+    "od_diam_ratio": 0.1419
+  },
+  "vistel13_right_2.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.602719646799117,
+      "y0": 0.43958057395143485,
+      "x0": 0.7912494481236204,
+      "x1": 0.9189668874172187
+    },
+    "fovea": {
+      "y": 0.5775253863134658,
+      "x": 0.44301986754966893
+    },
+    "height": 1812,
+    "orig_name": "vistel13_right_2.jpg",
+    "eye_id": "vistel13_right",
+    "split": "gallery",
+    "od_fovea_angle_deg": -7.79,
+    "od_diam_ratio": 0.1454
+  },
+  "vistel13_right_3.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.6226225165562914,
+      "y0": 0.452,
+      "x0": 0.8351523178807947,
+      "x1": 0.9623708609271523
+    },
+    "fovea": {
+      "y": 0.5869514348785873,
+      "x": 0.48517660044150107
+    },
+    "height": 1812,
+    "orig_name": "vistel13_right_3.jpg",
+    "eye_id": "vistel13_right",
+    "split": "gallery",
+    "od_fovea_angle_deg": -6.844,
+    "od_diam_ratio": 0.1489
+  },
+  "vistel13_right_4.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.6575452538631347,
+      "y0": 0.4909139072847682,
+      "x0": 0.8002295805739514,
+      "x1": 0.9254525386313466
+    },
+    "fovea": {
+      "y": 0.6108984547461368,
+      "x": 0.4524988962472406
+    },
+    "height": 1812,
+    "orig_name": "vistel13_right_4.jpg",
+    "eye_id": "vistel13_right",
+    "split": "gallery",
+    "od_fovea_angle_deg": -5.106,
+    "od_diam_ratio": 0.1459
+  },
+  "vistel14_left_0.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.5084381898454746,
+      "y0": 0.36309878587196465,
+      "x0": 0.16082229580573953,
+      "x1": 0.2801903973509934
+    },
+    "fovea": {
+      "y": 0.5421509381898454,
+      "x": 0.6118239514348786
+    },
+    "height": 1812,
+    "orig_name": "vistel14_left_0.jpg",
+    "eye_id": "vistel14_left",
+    "split": "query",
+    "od_fovea_angle_deg": 15.209,
+    "od_diam_ratio": 0.1324
+  },
+  "vistel14_left_1.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.5359078366445916,
+      "y0": 0.37958057395143485,
+      "x0": 0.4525,
+      "x1": 0.5868515452538632
+    },
+    "fovea": {
+      "y": 0.5379056291390728,
+      "x": 0.9149889624724062
+    },
+    "height": 1812,
+    "orig_name": "vistel14_left_1.jpg",
+    "eye_id": "vistel14_left",
+    "split": "gallery",
+    "od_fovea_angle_deg": 11.463,
+    "od_diam_ratio": 0.1453
+  },
+  "vistel14_right_0.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.5498923841059602,
+      "y0": 0.40055739514348787,
+      "x0": 0.7227014348785873,
+      "x1": 0.8525579470198675
+    },
+    "fovea": {
+      "y": 0.5691211368653422,
+      "x": 0.3708402317880795
+    },
+    "height": 1812,
+    "orig_name": "vistel14_right_0.jpg",
+    "eye_id": "vistel14_right",
+    "split": "query",
+    "od_fovea_angle_deg": -12.696,
+    "od_diam_ratio": 0.1396
+  },
+  "vistel14_right_1.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.5888493377483445,
+      "y0": 0.438016004415011,
+      "x0": 0.6397930463576158,
+      "x1": 0.767651766004415
+    },
+    "fovea": {
+      "y": 0.6015852649006622,
+      "x": 0.2786920529801325
+    },
+    "height": 1812,
+    "orig_name": "vistel14_right_1.jpg",
+    "eye_id": "vistel14_right",
+    "split": "gallery",
+    "od_fovea_angle_deg": -11.717,
+    "od_diam_ratio": 0.1393
+  },
+  "vistel14_right_2.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.37808222958057397,
+      "y0": 0.23673841059602646,
+      "x0": 0.7396826710816777,
+      "x1": 0.8700386313465783
+    },
+    "fovea": {
+      "y": 0.3960623620309051,
+      "x": 0.3805794701986755
+    },
+    "height": 1812,
+    "orig_name": "vistel14_right_2.jpg",
+    "eye_id": "vistel14_right",
+    "split": "gallery",
+    "od_fovea_angle_deg": -11.802,
+    "od_diam_ratio": 0.1358
+  },
+  "vistel14_right_3.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.5164293598233995,
+      "y0": 0.363598233995585,
+      "x0": 0.4455077262693157,
+      "x1": 0.5793598233995585
+    },
+    "fovea": {
+      "y": 0.484409185675742,
+      "x": 0.17946835908756442
+    },
+    "height": 1812,
+    "orig_name": "vistel14_right_3.jpg",
+    "eye_id": "vistel14_right",
+    "split": "gallery",
+    "od_fovea_angle_deg": -7.595,
+    "od_diam_ratio": 0.1433
+  },
+  "vistel15_left_0.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.6026666666666666,
+      "y0": 0.41558057395143483,
+      "x0": 0.13969094922737307,
+      "x1": 0.30183222958057393
+    },
+    "fovea": {
+      "y": 0.5627549668874171,
+      "x": 0.6131434878587196
+    },
+    "height": 1812,
+    "orig_name": "vistel15_left_0.jpg",
+    "eye_id": "vistel15_left",
+    "split": "query",
+    "od_fovea_angle_deg": 7.783,
+    "od_diam_ratio": 0.1746
+  },
+  "vistel15_left_1.png": {
+    "width": 1814,
+    "optic": {
+      "y1": 0.6051626240352812,
+      "y0": 0.4190738699007717,
+      "x0": 0.12522326350606394,
+      "x1": 0.288861631753032
+    },
+    "fovea": {
+      "y": 0.5674958654906285,
+      "x": 0.6001736493936054
+    },
+    "height": 1814,
+    "orig_name": "vistel15_left_1.jpg",
+    "eye_id": "vistel15_left",
+    "split": "gallery",
+    "od_fovea_angle_deg": 8.018,
+    "od_diam_ratio": 0.1749
+  },
+  "vistel15_left_2.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.6047792494481236,
+      "y0": 0.4199834437086093,
+      "x0": 0.1392935982339956,
+      "x1": 0.30061534216335545
+    },
+    "fovea": {
+      "y": 0.574562637969095,
+      "x": 0.6075262141280354
+    },
+    "height": 1812,
+    "orig_name": "vistel15_left_2.jpg",
+    "eye_id": "vistel15_left",
+    "split": "gallery",
+    "od_fovea_angle_deg": 9.115,
+    "od_diam_ratio": 0.1731
+  },
+  "vistel15_left_3.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.48343046357615893,
+      "y0": 0.30781898454746137,
+      "x0": 0.14817218543046357,
+      "x1": 0.30981456953642383
+    },
+    "fovea": {
+      "y": 0.4510022075055188,
+      "x": 0.6094017660044151
+    },
+    "height": 1812,
+    "orig_name": "vistel15_left_3.jpg",
+    "eye_id": "vistel15_left",
+    "split": "gallery",
+    "od_fovea_angle_deg": 8.283,
+    "od_diam_ratio": 0.1686
+  },
+  "vistel15_left_4.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.600284216335541,
+      "y0": 0.41648730684326707,
+      "x0": 0.13629690949227374,
+      "x1": 0.2946219646799117
+    },
+    "fovea": {
+      "y": 0.5658222958057395,
+      "x": 0.600284216335541
+    },
+    "height": 1812,
+    "orig_name": "vistel15_left_4.jpg",
+    "eye_id": "vistel15_left",
+    "split": "gallery",
+    "od_fovea_angle_deg": 8.489,
+    "od_diam_ratio": 0.1711
+  },
+  "vistel15_right_0.png": {
+    "width": 1814,
+    "optic": {
+      "y1": 0.5752287761852259,
+      "y0": 0.403109151047409,
+      "x0": 0.7034454244762954,
+      "x1": 0.8466289966923926
+    },
+    "fovea": {
+      "y": 0.5552728776185226,
+      "x": 0.3636962513781698
+    },
+    "height": 1814,
+    "orig_name": "vistel15_right_0.jpg",
+    "eye_id": "vistel15_right",
+    "split": "query",
+    "od_fovea_angle_deg": -9.13,
+    "od_diam_ratio": 0.1577
+  },
+  "vistel15_right_1.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.5932919426048565,
+      "y0": 0.42347958057395146,
+      "x0": 0.6841915011037528,
+      "x1": 0.8225386313465782
+    },
+    "fovea": {
+      "y": 0.5678200883002207,
+      "x": 0.34306843267108167
+    },
+    "height": 1812,
+    "orig_name": "vistel15_right_1.jpg",
+    "eye_id": "vistel15_right",
+    "split": "gallery",
+    "od_fovea_angle_deg": -8.242,
+    "od_diam_ratio": 0.1541
+  },
+  "vistel15_right_2.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.5953421633554083,
+      "y0": 0.431523178807947,
+      "x0": 0.683744481236203,
+      "x1": 0.8315811258278146
+    },
+    "fovea": {
+      "y": 0.5713686534216336,
+      "x": 0.35885347682119206
+    },
+    "height": 1812,
+    "orig_name": "vistel15_right_2.jpg",
+    "eye_id": "vistel15_right",
+    "split": "gallery",
+    "od_fovea_angle_deg": -8.266,
+    "od_diam_ratio": 0.1558
+  },
+  "vistel15_right_3.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.5658747240618102,
+      "y0": 0.3995584988962472,
+      "x0": 0.575364238410596,
+      "x1": 0.7291942604856512
+    },
+    "fovea": {
+      "y": 0.5503918322295807,
+      "x": 0.253719646799117
+    },
+    "height": 1812,
+    "orig_name": "vistel15_right_3.jpg",
+    "eye_id": "vistel15_right",
+    "split": "gallery",
+    "od_fovea_angle_deg": -9.637,
+    "od_diam_ratio": 0.1601
+  },
+  "vistel15_right_4.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.583355408388521,
+      "y0": 0.41803807947019866,
+      "x0": 0.6892384105960264,
+      "x1": 0.8335789183222958
+    },
+    "fovea": {
+      "y": 0.5578835540838852,
+      "x": 0.3648468543046358
+    },
+    "height": 1812,
+    "orig_name": "vistel15_right_4.jpg",
+    "eye_id": "vistel15_right",
+    "split": "gallery",
+    "od_fovea_angle_deg": -8.206,
+    "od_diam_ratio": 0.1548
+  },
+  "vistel16_left_0.png": {
+    "width": 1810,
+    "optic": {
+      "y1": 0.5204243093922652,
+      "y0": 0.3915668508287293,
+      "x0": 0.1817988950276243,
+      "x1": 0.2876817679558011
+    },
+    "fovea": {
+      "y": 0.5468950276243094,
+      "x": 0.619814364640884
+    },
+    "height": 1810,
+    "orig_name": "vistel16_left_0.jpg",
+    "eye_id": "vistel16_left",
+    "split": "query",
+    "od_fovea_angle_deg": 13.282,
+    "od_diam_ratio": 0.1174
+  },
+  "vistel16_left_1.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.521923289183223,
+      "y0": 0.39905905077262693,
+      "x0": 0.1832974613686534,
+      "x1": 0.2846854304635761
+    },
+    "fovea": {
+      "y": 0.5503918322295807,
+      "x": 0.6220626379690949
+    },
+    "height": 1812,
+    "orig_name": "vistel16_left_1.jpg",
+    "eye_id": "vistel16_left",
+    "split": "gallery",
+    "od_fovea_angle_deg": 13.043,
+    "od_diam_ratio": 0.1121
+  },
+  "vistel16_left_2.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.5354083885209714,
+      "y0": 0.4095474613686534,
+      "x0": 0.1653173289183223,
+      "x1": 0.2687030905077263
+    },
+    "fovea": {
+      "y": 0.5516404525386314,
+      "x": 0.6095764348785871
+    },
+    "height": 1812,
+    "orig_name": "vistel16_left_2.jpg",
+    "eye_id": "vistel16_left",
+    "split": "gallery",
+    "od_fovea_angle_deg": 11.401,
+    "od_diam_ratio": 0.1146
+  },
+  "vistel16_left_3.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.5164293598233995,
+      "y0": 0.391067880794702,
+      "x0": 0.17330849889624722,
+      "x1": 0.2796909492273731
+    },
+    "fovea": {
+      "y": 0.5451476269315673,
+      "x": 0.6085775386313464
+    },
+    "height": 1812,
+    "orig_name": "vistel16_left_3.jpg",
+    "eye_id": "vistel16_left",
+    "split": "gallery",
+    "od_fovea_angle_deg": 13.453,
+    "od_diam_ratio": 0.1159
+  },
+  "vistel16_left_4.png": {
+    "width": 1810,
+    "optic": {
+      "y1": 0.5259182320441989,
+      "y0": 0.39955801104972377,
+      "x0": 0.18030055248618784,
+      "x1": 0.2851845303867403
+    },
+    "fovea": {
+      "y": 0.5493922651933703,
+      "x": 0.6170674033149172
+    },
+    "height": 1810,
+    "orig_name": "vistel16_left_4.jpg",
+    "eye_id": "vistel16_left",
+    "split": "gallery",
+    "od_fovea_angle_deg": 12.706,
+    "od_diam_ratio": 0.1156
+  },
+  "vistel16_left_5.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.5303796909492273,
+      "y0": 0.40366004415011036,
+      "x0": 0.17810596026490066,
+      "x1": 0.27888300220750556
+    },
+    "fovea": {
+      "y": 0.561560706401766,
+      "x": 0.6116467991169978
+    },
+    "height": 1812,
+    "orig_name": "vistel16_left_5.jpg",
+    "eye_id": "vistel16_left",
+    "split": "gallery",
+    "od_fovea_angle_deg": 13.861,
+    "od_diam_ratio": 0.1137
+  },
+  "vistel16_left_6.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.5613796909492275,
+      "y0": 0.44251103752759385,
+      "x0": 0.07441777041942604,
+      "x1": 0.16781456953642387
+    },
+    "fovea": {
+      "y": 0.5853532008830021,
+      "x": 0.504192880794702
+    },
+    "height": 1812,
+    "orig_name": "vistel16_left_6.jpg",
+    "eye_id": "vistel16_left",
+    "split": "gallery",
+    "od_fovea_angle_deg": 12.283,
+    "od_diam_ratio": 0.1061
+  },
+  "vistel16_left_7.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.5603807947019868,
+      "y0": 0.4420115894039735,
+      "x0": 0.057436534216335544,
+      "x1": 0.14833609271523177
+    },
+    "fovea": {
+      "y": 0.5796095474613687,
+      "x": 0.48246688741721855
+    },
+    "height": 1812,
+    "orig_name": "vistel16_left_7.jpg",
+    "eye_id": "vistel16_left",
+    "split": "gallery",
+    "od_fovea_angle_deg": 11.672,
+    "od_diam_ratio": 0.1046
+  },
+  "vistel16_left_8.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.526917770419426,
+      "y0": 0.4000579470198676,
+      "x0": 0.17930187637969094,
+      "x1": 0.28268763796909485
+    },
+    "fovea": {
+      "y": 0.541401766004415,
+      "x": 0.6238107064017661
+    },
+    "height": 1812,
+    "orig_name": "vistel16_left_8.jpg",
+    "eye_id": "vistel16_left",
+    "split": "gallery",
+    "od_fovea_angle_deg": 11.219,
+    "od_diam_ratio": 0.1151
+  },
+  "vistel16_left_9.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.5234216335540839,
+      "y0": 0.397560706401766,
+      "x0": 0.17780353200883003,
+      "x1": 0.2846854304635761
+    },
+    "fovea": {
+      "y": 0.5493929359823401,
+      "x": 0.6180670529801324
+    },
+    "height": 1812,
+    "orig_name": "vistel16_left_9.jpg",
+    "eye_id": "vistel16_left",
+    "split": "gallery",
+    "od_fovea_angle_deg": 12.943,
+    "od_diam_ratio": 0.1164
+  },
+  "vistel16_left_10.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.37858167770419426,
+      "y0": 0.26171081677704194,
+      "x0": 0.17980132450331127,
+      "x1": 0.28218818984547456
+    },
+    "fovea": {
+      "y": 0.39331539735099336,
+      "x": 0.6110747792494481
+    },
+    "height": 1812,
+    "orig_name": "vistel16_left_10.jpg",
+    "eye_id": "vistel16_left",
+    "split": "gallery",
+    "od_fovea_angle_deg": 10.897,
+    "od_diam_ratio": 0.1096
+  },
+  "vistel16_left_11.png": {
+    "width": 1810,
+    "optic": {
+      "y1": 0.532910497237569,
+      "y0": 0.403553591160221,
+      "x0": 0.17280883977900552,
+      "x1": 0.2791911602209945
+    },
+    "fovea": {
+      "y": 0.5496419889502763,
+      "x": 0.6160685082872929
+    },
+    "height": 1810,
+    "orig_name": "vistel16_left_11.jpg",
+    "eye_id": "vistel16_left",
+    "split": "gallery",
+    "od_fovea_angle_deg": 11.789,
+    "od_diam_ratio": 0.1179
+  },
+  "vistel16_right_0.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.567373068432671,
+      "y0": 0.4215342163355408,
+      "x0": 0.6662637969094922,
+      "x1": 0.8116032008830022
+    },
+    "fovea": {
+      "y": 0.5426503863134658,
+      "x": 0.3601020971302428
+    },
+    "height": 1812,
+    "orig_name": "vistel16_right_0.jpg",
+    "eye_id": "vistel16_right",
+    "split": "query",
+    "od_fovea_angle_deg": -7.25,
+    "od_diam_ratio": 0.1456
+  },
+  "vistel16_right_1.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.557384105960265,
+      "y0": 0.40705022075055186,
+      "x0": 0.6647654525386314,
+      "x1": 0.8180960264900662
+    },
+    "fovea": {
+      "y": 0.5376559050772627,
+      "x": 0.36384795805739517
+    },
+    "height": 1812,
+    "orig_name": "vistel16_right_1.jpg",
+    "eye_id": "vistel16_right",
+    "split": "gallery",
+    "od_fovea_angle_deg": -8.353,
+    "od_diam_ratio": 0.1518
+  },
+  "vistel16_right_2.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.5817130242825607,
+      "y0": 0.445514348785872,
+      "x0": 0.8102075055187637,
+      "x1": 0.91198233995585
+    },
+    "fovea": {
+      "y": 0.5762251655629139,
+      "x": 0.4759470198675496
+    },
+    "height": 1812,
+    "orig_name": "vistel16_right_2.jpg",
+    "eye_id": "vistel16_right",
+    "split": "gallery",
+    "od_fovea_angle_deg": -9.234,
+    "od_diam_ratio": 0.119
+  },
+  "vistel16_right_3.png": {
+    "width": 1810,
+    "optic": {
+      "y1": 0.5583292817679558,
+      "y0": 0.4074961325966851,
+      "x0": 0.6552220994475139,
+      "x1": 0.8090519337016575
+    },
+    "fovea": {
+      "y": 0.5368530386740332,
+      "x": 0.3540552486187845
+    },
+    "height": 1810,
+    "orig_name": "vistel16_right_3.jpg",
+    "eye_id": "vistel16_right",
+    "split": "gallery",
+    "od_fovea_angle_deg": -8.12,
+    "od_diam_ratio": 0.1523
+  },
+  "vistel16_right_4.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.5513907284768212,
+      "y0": 0.41304359823399556,
+      "x0": 0.8355767108167771,
+      "x1": 0.9419591611479028
+    },
+    "fovea": {
+      "y": 0.5441487306843267,
+      "x": 0.5199254966887417
+    },
+    "height": 1812,
+    "orig_name": "vistel16_right_4.jpg",
+    "eye_id": "vistel16_right",
+    "split": "gallery",
+    "od_fovea_angle_deg": -9.532,
+    "od_diam_ratio": 0.1224
+  },
+  "vistel16_right_5.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.5537748344370861,
+      "y0": 0.4115894039735099,
+      "x0": 0.21302869757174392,
+      "x1": 0.3502251655629139
+    },
+    "fovea": {
+      "y": 0.5270284522933529,
+      "x": -0.05097056659308313
+    },
+    "height": 1812,
+    "orig_name": "vistel16_right_5.jpg",
+    "eye_id": "vistel16_right",
+    "split": "gallery",
+    "od_fovea_angle_deg": -7.595,
+    "od_diam_ratio": 0.1397
+  },
+  "vistel16_right_6.png": {
+    "width": 1814,
+    "optic": {
+      "y1": 0.6001736493936054,
+      "y0": 0.4594845644983462,
+      "x0": 0.8256753031973539,
+      "x1": 0.9344349503858875
+    },
+    "fovea": {
+      "y": 0.5859550716648292,
+      "x": 0.505383131201764
+    },
+    "height": 1814,
+    "orig_name": "vistel16_right_6.jpg",
+    "eye_id": "vistel16_right",
+    "split": "gallery",
+    "od_fovea_angle_deg": -8.52,
+    "od_diam_ratio": 0.1247
+  },
+  "vistel16_right_7.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.5468432671081679,
+      "y0": 0.4010044150110375,
+      "x0": 0.6532257174392936,
+      "x1": 0.8020612582781457
+    },
+    "fovea": {
+      "y": 0.539101821192053,
+      "x": 0.35155905077262695
+    },
+    "height": 1812,
+    "orig_name": "vistel16_right_7.jpg",
+    "eye_id": "vistel16_right",
+    "split": "gallery",
+    "od_fovea_angle_deg": -9.832,
+    "od_diam_ratio": 0.1473
+  },
+  "vistel16_right_8.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.5578311258278146,
+      "y0": 0.40799668874172185,
+      "x0": 0.6727041942604857,
+      "x1": 0.8150469094922738
+    },
+    "fovea": {
+      "y": 0.537603476821192,
+      "x": 0.35805187637969094
+    },
+    "height": 1812,
+    "orig_name": "vistel16_right_8.jpg",
+    "eye_id": "vistel16_right",
+    "split": "gallery",
+    "od_fovea_angle_deg": -8.068,
+    "od_diam_ratio": 0.1461
+  },
+  "vistel16_right_9.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.6512279249448123,
+      "y0": 0.5038907284768211,
+      "x0": 0.5463438189845474,
+      "x1": 0.6871881898454746
+    },
+    "fovea": {
+      "y": 0.6295019315673289,
+      "x": 0.2331898454746137
+    },
+    "height": 1812,
+    "orig_name": "vistel16_right_9.jpg",
+    "eye_id": "vistel16_right",
+    "split": "gallery",
+    "od_fovea_angle_deg": -7.712,
+    "od_diam_ratio": 0.1441
+  },
+  "vistel16_right_10.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.5582649006622517,
+      "y0": 0.4080971302428256,
+      "x0": 0.702944812362031,
+      "x1": 0.8496203090507727
+    },
+    "fovea": {
+      "y": 0.5490353200883002,
+      "x": 0.39961589403973513
+    },
+    "height": 1812,
+    "orig_name": "vistel16_right_10.jpg",
+    "eye_id": "vistel16_right",
+    "split": "gallery",
+    "od_fovea_angle_deg": -9.917,
+    "od_diam_ratio": 0.1484
+  },
+  "vistel16_right_11.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.5612582781456954,
+      "y0": 0.40909492273730685,
+      "x0": 0.6640309050772627,
+      "x1": 0.8186887417218542
+    },
+    "fovea": {
+      "y": 0.5423002207505518,
+      "x": 0.3614503311258278
+    },
+    "height": 1812,
+    "orig_name": "vistel16_right_11.jpg",
+    "eye_id": "vistel16_right",
+    "split": "gallery",
+    "od_fovea_angle_deg": -8.551,
+    "od_diam_ratio": 0.1534
+  },
+  "vistel17_left_0.png": {
+    "width": 1810,
+    "optic": {
+      "y1": 0.5633767955801104,
+      "y0": 0.41653922651933695,
+      "x0": 0.1668154696132597,
+      "x1": 0.29517348066298343
+    },
+    "fovea": {
+      "y": 0.5436486187845304,
+      "x": 0.6215624309392266
+    },
+    "height": 1810,
+    "orig_name": "vistel17_left_0.jpg",
+    "eye_id": "vistel17_left",
+    "split": "query",
+    "od_fovea_angle_deg": 7.827,
+    "od_diam_ratio": 0.1376
+  },
+  "vistel17_left_1.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.5538879690949228,
+      "y0": 0.40754966887417216,
+      "x0": 0.17280905077262693,
+      "x1": 0.3001683222958057
+    },
+    "fovea": {
+      "y": 0.5411520419426048,
+      "x": 0.6203145695364238
+    },
+    "height": 1812,
+    "orig_name": "vistel17_left_1.jpg",
+    "eye_id": "vistel17_left",
+    "split": "gallery",
+    "od_fovea_angle_deg": 8.948,
+    "od_diam_ratio": 0.1368
+  },
+  "vistel17_left_2.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.5658747240618102,
+      "y0": 0.41803807947019866,
+      "x0": 0.1703118101545254,
+      "x1": 0.300667770419426
+    },
+    "fovea": {
+      "y": 0.5491432119205297,
+      "x": 0.6183167770419427
+    },
+    "height": 1812,
+    "orig_name": "vistel17_left_2.jpg",
+    "eye_id": "vistel17_left",
+    "split": "gallery",
+    "od_fovea_angle_deg": 8.496,
+    "od_diam_ratio": 0.1391
+  },
+  "vistel17_left_3.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.5872008830022075,
+      "y0": 0.43952759381898454,
+      "x0": 0.16862693156732894,
+      "x1": 0.29883885209713024
+    },
+    "fovea": {
+      "y": 0.5500331125827815,
+      "x": 0.6168852097130243
+    },
+    "height": 1812,
+    "orig_name": "vistel17_left_3.jpg",
+    "eye_id": "vistel17_left",
+    "split": "gallery",
+    "od_fovea_angle_deg": 5.467,
+    "od_diam_ratio": 0.1389
+  },
+  "vistel17_left_4.png": {
+    "width": 1810,
+    "optic": {
+      "y1": 0.5693171270718231,
+      "y0": 0.42198011049723755,
+      "x0": 0.1637657458563536,
+      "x1": 0.291124861878453
+    },
+    "fovea": {
+      "y": 0.5488397790055249,
+      "x": 0.610771270718232
+    },
+    "height": 1810,
+    "orig_name": "vistel17_left_4.jpg",
+    "eye_id": "vistel17_left",
+    "split": "gallery",
+    "od_fovea_angle_deg": 7.9,
+    "od_diam_ratio": 0.1373
+  },
+  "vistel17_right_0.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.6056600441501103,
+      "y0": 0.45299779249448124,
+      "x0": 0.6740088300220751,
+      "x1": 0.8067152317880795
+    },
+    "fovea": {
+      "y": 0.5410529801324504,
+      "x": 0.355962472406181
+    },
+    "height": 1812,
+    "orig_name": "vistel17_right_0.jpg",
+    "eye_id": "vistel17_right",
+    "split": "query",
+    "od_fovea_angle_deg": -1.747,
+    "od_diam_ratio": 0.1427
+  },
+  "vistel17_right_1.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.6073289183222959,
+      "y0": 0.45899282560706406,
+      "x0": 0.6722571743929361,
+      "x1": 0.8041114790286976
+    },
+    "fovea": {
+      "y": 0.5371564569536423,
+      "x": 0.35685568432671083
+    },
+    "height": 1812,
+    "orig_name": "vistel17_right_1.jpg",
+    "eye_id": "vistel17_right",
+    "split": "gallery",
+    "od_fovea_angle_deg": -0.6,
+    "od_diam_ratio": 0.1401
+  },
+  "vistel17_right_2.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.604332229580574,
+      "y0": 0.4554966887417219,
+      "x0": 0.6732560706401767,
+      "x1": 0.8046109271523179
+    },
+    "fovea": {
+      "y": 0.536407284768212,
+      "x": 0.35286009933774837
+    },
+    "height": 1812,
+    "orig_name": "vistel17_right_2.jpg",
+    "eye_id": "vistel17_right",
+    "split": "gallery",
+    "od_fovea_angle_deg": -0.963,
+    "od_diam_ratio": 0.1401
+  },
+  "vistel17_right_3.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.5881986754966888,
+      "y0": 0.43803090507726267,
+      "x0": 0.6765033112582782,
+      "x1": 0.8067152317880795
+    },
+    "fovea": {
+      "y": 0.5348167770419426,
+      "x": 0.35696026490066224
+    },
+    "height": 1812,
+    "orig_name": "vistel17_right_3.jpg",
+    "eye_id": "vistel17_right",
+    "split": "gallery",
+    "od_fovea_angle_deg": -3.229,
+    "od_diam_ratio": 0.1402
+  },
+  "vistel17_right_4.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.5926887417218543,
+      "y0": 0.44252097130242823,
+      "x0": 0.6760044150110376,
+      "x1": 0.8062163355408388
+    },
+    "fovea": {
+      "y": 0.5340684326710816,
+      "x": 0.355962472406181
+    },
+    "height": 1812,
+    "orig_name": "vistel17_right_4.jpg",
+    "eye_id": "vistel17_right",
+    "split": "gallery",
+    "od_fovea_angle_deg": -2.448,
+    "od_diam_ratio": 0.1402
+  },
+  "vistel18_left_0.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.5737306843267108,
+      "y0": 0.43703311258278144,
+      "x0": 0.1491699779249448,
+      "x1": 0.26441501103752757
+    },
+    "fovea": {
+      "y": 0.5398057395143488,
+      "x": 0.6188807947019868
+    },
+    "height": 1812,
+    "orig_name": "vistel18_left_0.jpg",
+    "eye_id": "vistel18_left",
+    "split": "query",
+    "od_fovea_angle_deg": 4.775,
+    "od_diam_ratio": 0.126
+  },
+  "vistel18_left_1.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.5742295805739515,
+      "y0": 0.4360353200883002,
+      "x0": 0.15216335540838852,
+      "x1": 0.2718984547461369
+    },
+    "fovea": {
+      "y": 0.5365629139072847,
+      "x": 0.626364238410596
+    },
+    "height": 1812,
+    "orig_name": "vistel18_left_1.jpg",
+    "eye_id": "vistel18_left",
+    "split": "gallery",
+    "od_fovea_angle_deg": 4.338,
+    "od_diam_ratio": 0.129
+  },
+  "vistel18_left_2.png": {
+    "width": 1810,
+    "optic": {
+      "y1": 0.5763093922651934,
+      "y0": 0.439460773480663,
+      "x0": 0.1328,
+      "x1": 0.2516685082872928
+    },
+    "fovea": {
+      "y": 0.5301104972375691,
+      "x": 0.6020309392265193
+    },
+    "height": 1810,
+    "orig_name": "vistel18_left_2.jpg",
+    "eye_id": "vistel18_left",
+    "split": "gallery",
+    "od_fovea_angle_deg": 3.104,
+    "od_diam_ratio": 0.1279
+  },
+  "vistel18_left_3.png": {
+    "width": 1810,
+    "optic": {
+      "y1": 0.5768088397790054,
+      "y0": 0.43396685082872927,
+      "x0": 0.12880441988950275,
+      "x1": 0.24867182320441988
+    },
+    "fovea": {
+      "y": 0.5346055248618784,
+      "x": 0.6027801104972376
+    },
+    "height": 1810,
+    "orig_name": "vistel18_left_3.jpg",
+    "eye_id": "vistel18_left",
+    "split": "gallery",
+    "od_fovea_angle_deg": 4.036,
+    "od_diam_ratio": 0.1314
+  },
+  "vistel18_left_4.png": {
+    "width": 1814,
+    "optic": {
+      "y1": 0.7114277839029768,
+      "y0": 0.5742309812568909,
+      "x0": 0.14917034178610802,
+      "x1": 0.2639167585446527
+    },
+    "fovea": {
+      "y": 0.6665270121278942,
+      "x": 0.6196306504961411
+    },
+    "height": 1814,
+    "orig_name": "vistel18_left_4.jpg",
+    "eye_id": "vistel18_left",
+    "split": "gallery",
+    "od_fovea_angle_deg": 3.283,
+    "od_diam_ratio": 0.126
+  },
+  "vistel18_left_5.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.5618791390728477,
+      "y0": 0.4255298013245033,
+      "x0": 0.14633830022075053,
+      "x1": 0.2637086092715232
+    },
+    "fovea": {
+      "y": 0.5279166666666666,
+      "x": 0.6115742273730683
+    },
+    "height": 1812,
+    "orig_name": "vistel18_left_5.jpg",
+    "eye_id": "vistel18_left",
+    "split": "gallery",
+    "od_fovea_angle_deg": 4.81,
+    "od_diam_ratio": 0.1269
+  },
+  "vistel18_right_0.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.6178173289183224,
+      "y0": 0.4714790286975717,
+      "x0": 0.7192052980132451,
+      "x1": 0.8400717439293598
+    },
+    "fovea": {
+      "y": 0.547894591611479,
+      "x": 0.3611009933774834
+    },
+    "height": 1812,
+    "orig_name": "vistel18_right_0.jpg",
+    "eye_id": "vistel18_right",
+    "split": "query",
+    "od_fovea_angle_deg": -0.444,
+    "od_diam_ratio": 0.1336
+  },
+  "vistel18_right_1.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.6058305739514349,
+      "y0": 0.4569950331125828,
+      "x0": 0.6887389624724061,
+      "x1": 0.8195943708609271
+    },
+    "fovea": {
+      "y": 0.5386548013245033,
+      "x": 0.3418722406181015
+    },
+    "height": 1812,
+    "orig_name": "vistel18_right_1.jpg",
+    "eye_id": "vistel18_right",
+    "split": "gallery",
+    "od_fovea_angle_deg": -1.006,
+    "od_diam_ratio": 0.1398
+  },
+  "vistel18_right_2.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.5998371964679912,
+      "y0": 0.44850441501103755,
+      "x0": 0.6967301324503311,
+      "x1": 0.8250883002207505
+    },
+    "fovea": {
+      "y": 0.5306636313465783,
+      "x": 0.34836506622516555
+    },
+    "height": 1812,
+    "orig_name": "vistel18_right_2.jpg",
+    "eye_id": "vistel18_right",
+    "split": "gallery",
+    "od_fovea_angle_deg": -0.902,
+    "od_diam_ratio": 0.1398
+  },
+  "vistel18_right_3.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.6033333333333334,
+      "y0": 0.4510016556291391,
+      "x0": 0.7002262693156732,
+      "x1": 0.8270860927152317
+    },
+    "fovea": {
+      "y": 0.5336603200883002,
+      "x": 0.34611754966887415
+    },
+    "height": 1812,
+    "orig_name": "vistel18_right_3.jpg",
+    "eye_id": "vistel18_right",
+    "split": "gallery",
+    "od_fovea_angle_deg": -0.891,
+    "od_diam_ratio": 0.1396
+  },
+  "vistel18_right_4.png": {
+    "width": 1810,
+    "optic": {
+      "y1": 0.7401812154696132,
+      "y0": 0.6013348066298342,
+      "x0": 0.7217016574585635,
+      "x1": 0.839571270718232
+    },
+    "fovea": {
+      "y": 0.6919845303867403,
+      "x": 0.3715889502762431
+    },
+    "height": 1810,
+    "orig_name": "vistel18_right_4.jpg",
+    "eye_id": "vistel18_right",
+    "split": "gallery",
+    "od_fovea_angle_deg": -2.971,
+    "od_diam_ratio": 0.1284
+  },
+  "vistel18_right_5.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.6048316777041943,
+      "y0": 0.45949227373068435,
+      "x0": 0.7222019867549668,
+      "x1": 0.845066225165563
+    },
+    "fovea": {
+      "y": 0.5336603200883002,
+      "x": 0.36784354304635763
+    },
+    "height": 1812,
+    "orig_name": "vistel18_right_5.jpg",
+    "eye_id": "vistel18_right",
+    "split": "gallery",
+    "od_fovea_angle_deg": -0.206,
+    "od_diam_ratio": 0.1341
+  },
+  "vistel19_left_0.png": {
+    "width": 1810,
+    "optic": {
+      "y1": 0.5678718232044199,
+      "y0": 0.4180375690607735,
+      "x0": 0.1817988950276243,
+      "x1": 0.326139226519337
+    },
+    "fovea": {
+      "y": 0.5419005524861878,
+      "x": 0.6305524861878453
+    },
+    "height": 1810,
+    "orig_name": "vistel19_left_0.jpg",
+    "eye_id": "vistel19_left",
+    "split": "query",
+    "od_fovea_angle_deg": 7.405,
+    "od_diam_ratio": 0.1471
+  },
+  "vistel19_left_1.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.5607593818984548,
+      "y0": 0.4115894039735099,
+      "x0": 0.18010154525386313,
+      "x1": 0.32278587196467995
+    },
+    "fovea": {
+      "y": 0.5400551876379691,
+      "x": 0.625615894039735
+    },
+    "height": 1812,
+    "orig_name": "vistel19_left_1.jpg",
+    "eye_id": "vistel19_left",
+    "split": "gallery",
+    "od_fovea_angle_deg": 8.194,
+    "od_diam_ratio": 0.1459
+  },
+  "vistel19_left_2.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.5758636865342163,
+      "y0": 0.425030353200883,
+      "x0": 0.13984547461368654,
+      "x1": 0.27319812362030904
+    },
+    "fovea": {
+      "y": 0.5508912803532009,
+      "x": 0.5693708609271522
+    },
+    "height": 1812,
+    "orig_name": "vistel19_left_2.jpg",
+    "eye_id": "vistel19_left",
+    "split": "gallery",
+    "od_fovea_angle_deg": 7.915,
+    "od_diam_ratio": 0.1421
+  },
+  "vistel19_left_3.png": {
+    "width": 1810,
+    "optic": {
+      "y1": 0.4569944751381216,
+      "y0": 0.3006674033149171,
+      "x0": 0.15932375690607736,
+      "x1": 0.3046629834254143
+    },
+    "fovea": {
+      "y": 0.42977458563535914,
+      "x": 0.610075138121547
+    },
+    "height": 1810,
+    "orig_name": "vistel19_left_3.jpg",
+    "eye_id": "vistel19_left",
+    "split": "gallery",
+    "od_fovea_angle_deg": 7.674,
+    "od_diam_ratio": 0.1508
+  },
+  "vistel19_right_0.png": {
+    "width": 1810,
+    "optic": {
+      "y1": 0.6013348066298342,
+      "y0": 0.4420110497237569,
+      "x0": 0.7761414364640884,
+      "x1": 0.9149878453038675
+    },
+    "fovea": {
+      "y": 0.5883491712707183,
+      "x": 0.47921988950276245
+    },
+    "height": 1810,
+    "orig_name": "vistel19_right_0.jpg",
+    "eye_id": "vistel19_right",
+    "split": "query",
+    "od_fovea_angle_deg": -10.315,
+    "od_diam_ratio": 0.1491
+  },
+  "vistel19_right_1.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.4684635761589404,
+      "y0": 0.325280353200883,
+      "x0": 0.6420794701986754,
+      "x1": 0.7727902869757175
+    },
+    "fovea": {
+      "y": 0.4517505518763797,
+      "x": 0.3307682119205298
+    },
+    "height": 1812,
+    "orig_name": "vistel19_right_1.jpg",
+    "eye_id": "vistel19_right",
+    "split": "gallery",
+    "od_fovea_angle_deg": -8.289,
+    "od_diam_ratio": 0.1369
+  },
+  "vistel19_right_2.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.6340971302428255,
+      "y0": 0.48592494481236204,
+      "x0": 0.6395849889624725,
+      "x1": 0.7767814569536424
+    },
+    "fovea": {
+      "y": 0.6213752759381899,
+      "x": 0.33650551876379686
+    },
+    "height": 1812,
+    "orig_name": "vistel19_right_2.jpg",
+    "eye_id": "vistel19_right",
+    "split": "gallery",
+    "od_fovea_angle_deg": -9.375,
+    "od_diam_ratio": 0.1427
+  },
+  "vistel22_left_0.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.5104359823399558,
+      "y0": 0.34162251655629144,
+      "x0": 0.13035596026490068,
+      "x1": 0.2582146799116998
+    },
+    "fovea": {
+      "y": 0.5354083885209714,
+      "x": 0.6048316777041943
+    },
+    "height": 1812,
+    "orig_name": "vistel22_left_0.jpg",
+    "eye_id": "vistel22_left",
+    "split": "query",
+    "od_fovea_angle_deg": 14.918,
+    "od_diam_ratio": 0.1483
+  },
+  "vistel22_left_1.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.5119205298013244,
+      "y0": 0.3467858719646799,
+      "x0": 0.13120971302428255,
+      "x1": 0.25743046357615895
+    },
+    "fovea": {
+      "y": 0.5306291390728477,
+      "x": 0.6099006622516555
+    },
+    "height": 1812,
+    "orig_name": "vistel22_left_1.jpg",
+    "eye_id": "vistel22_left",
+    "split": "gallery",
+    "od_fovea_angle_deg": 13.696,
+    "od_diam_ratio": 0.1457
+  },
+  "vistel22_left_2.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.5159299116997792,
+      "y0": 0.35360927152317884,
+      "x0": 0.13435154525386314,
+      "x1": 0.2627097130242826
+    },
+    "fovea": {
+      "y": 0.5336603200883002,
+      "x": 0.6113245033112583
+    },
+    "height": 1812,
+    "orig_name": "vistel22_left_2.jpg",
+    "eye_id": "vistel22_left",
+    "split": "gallery",
+    "od_fovea_angle_deg": 13.472,
+    "od_diam_ratio": 0.1453
+  },
+  "vistel22_left_3.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.5078863134657836,
+      "y0": 0.3450662251655629,
+      "x0": 0.13579746136865345,
+      "x1": 0.26265728476821193
+    },
+    "fovea": {
+      "y": 0.5326089955849889,
+      "x": 0.6112720750551877
+    },
+    "height": 1812,
+    "orig_name": "vistel22_left_3.jpg",
+    "eye_id": "vistel22_left",
+    "split": "gallery",
+    "od_fovea_angle_deg": 14.444,
+    "od_diam_ratio": 0.1448
+  },
+  "vistel22_left_4.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.625615894039735,
+      "y0": 0.4649713024282561,
+      "x0": 0.2379735099337748,
+      "x1": 0.37367328918322296
+    },
+    "fovea": {
+      "y": 0.6438256070640177,
+      "x": 0.716664459161148
+    },
+    "height": 1812,
+    "orig_name": "vistel22_left_4.jpg",
+    "eye_id": "vistel22_left",
+    "split": "gallery",
+    "od_fovea_angle_deg": 13.487,
+    "od_diam_ratio": 0.1482
+  },
+  "vistel22_left_5.png": {
+    "width": 1810,
+    "optic": {
+      "y1": 0.503443093922652,
+      "y0": 0.3441193370165746,
+      "x0": 0.14384088397790054,
+      "x1": 0.26970165745856356
+    },
+    "fovea": {
+      "y": 0.5336596685082873,
+      "x": 0.616817679558011
+    },
+    "height": 1810,
+    "orig_name": "vistel22_left_5.jpg",
+    "eye_id": "vistel22_left",
+    "split": "gallery",
+    "od_fovea_angle_deg": 15.001,
+    "od_diam_ratio": 0.1426
+  },
+  "vistel22_left_6.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.5872008830022075,
+      "y0": 0.42056953642384104,
+      "x0": 0.23697571743929358,
+      "x1": 0.37067991169977926
+    },
+    "fovea": {
+      "y": 0.6138918322295804,
+      "x": 0.7116754966887417
+    },
+    "height": 1812,
+    "orig_name": "vistel22_left_6.jpg",
+    "eye_id": "vistel22_left",
+    "split": "gallery",
+    "od_fovea_angle_deg": 15.095,
+    "od_diam_ratio": 0.1502
+  },
+  "vistel22_left_7.png": {
+    "width": 1810,
+    "optic": {
+      "y1": 0.43002430939226516,
+      "y0": 0.2702011049723757,
+      "x0": 0.138846408839779,
+      "x1": 0.26320883977900555
+    },
+    "fovea": {
+      "y": 0.4445082872928177,
+      "x": 0.62006408839779
+    },
+    "height": 1810,
+    "orig_name": "vistel22_left_7.jpg",
+    "eye_id": "vistel22_left",
+    "split": "gallery",
+    "od_fovea_angle_deg": 12.695,
+    "od_diam_ratio": 0.1421
+  },
+  "vistel22_left_8.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.4929094922737307,
+      "y0": 0.34074613686534216,
+      "x0": 0.07882560706401766,
+      "x1": 0.19756291390728478
+    },
+    "fovea": {
+      "y": 0.5193509933774835,
+      "x": 0.54878587196468
+    },
+    "height": 1812,
+    "orig_name": "vistel22_left_8.jpg",
+    "eye_id": "vistel22_left",
+    "split": "gallery",
+    "od_fovea_angle_deg": 14.02,
+    "od_diam_ratio": 0.1355
+  },
+  "vistel22_right_0.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.5643763796909491,
+      "y0": 0.4000579470198676,
+      "x0": 0.7451766004415011,
+      "x1": 0.8530573951434879
+    },
+    "fovea": {
+      "y": 0.534908940397351,
+      "x": 0.3583540286975717
+    },
+    "height": 1812,
+    "orig_name": "vistel22_right_0.jpg",
+    "eye_id": "vistel22_right",
+    "split": "query",
+    "od_fovea_angle_deg": -6.817,
+    "od_diam_ratio": 0.1361
+  },
+  "vistel22_right_1.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.5368123620309051,
+      "y0": 0.37516997792494483,
+      "x0": 0.7408609271523179,
+      "x1": 0.8476247240618101
+    },
+    "fovea": {
+      "y": 0.5260860927152318,
+      "x": 0.3589558498896247
+    },
+    "height": 1812,
+    "orig_name": "vistel22_right_1.jpg",
+    "eye_id": "vistel22_right",
+    "split": "gallery",
+    "od_fovea_angle_deg": -9.148,
+    "od_diam_ratio": 0.1342
+  },
+  "vistel22_right_2.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.5568846578366446,
+      "y0": 0.39556291390728476,
+      "x0": 0.7351876379690949,
+      "x1": 0.8445667770419426
+    },
+    "fovea": {
+      "y": 0.5341597682119205,
+      "x": 0.35385899558498896
+    },
+    "height": 1812,
+    "orig_name": "vistel22_right_2.jpg",
+    "eye_id": "vistel22_right",
+    "split": "gallery",
+    "od_fovea_angle_deg": -7.569,
+    "od_diam_ratio": 0.1354
+  },
+  "vistel22_right_3.png": {
+    "width": 1810,
+    "optic": {
+      "y1": 0.5508906077348066,
+      "y0": 0.3860729281767956,
+      "x0": 0.7416795580110498,
+      "x1": 0.8500596685082873
+    },
+    "fovea": {
+      "y": 0.5284154696132597,
+      "x": 0.35335911602209946
+    },
+    "height": 1810,
+    "orig_name": "vistel22_right_3.jpg",
+    "eye_id": "vistel22_right",
+    "split": "gallery",
+    "od_fovea_angle_deg": -7.713,
+    "od_diam_ratio": 0.1366
+  },
+  "vistel22_right_4.png": {
+    "width": 1810,
+    "optic": {
+      "y1": 0.5309127071823204,
+      "y0": 0.3670939226519337,
+      "x0": 0.5738651933701657,
+      "x1": 0.6912353591160221
+    },
+    "fovea": {
+      "y": 0.5074386740331492,
+      "x": 0.20826961325966847
+    },
+    "height": 1810,
+    "orig_name": "vistel22_right_4.jpg",
+    "eye_id": "vistel22_right",
+    "split": "gallery",
+    "od_fovea_angle_deg": -7.842,
+    "od_diam_ratio": 0.1406
+  },
+  "vistel22_right_5.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.5543874172185431,
+      "y0": 0.3960623620309051,
+      "x0": 0.7296937086092716,
+      "x1": 0.8405711920529801
+    },
+    "fovea": {
+      "y": 0.5284161147902869,
+      "x": 0.3463672737306843
+    },
+    "height": 1812,
+    "orig_name": "vistel22_right_5.jpg",
+    "eye_id": "vistel22_right",
+    "split": "gallery",
+    "od_fovea_angle_deg": -6.912,
+    "od_diam_ratio": 0.1346
+  },
+  "vistel22_right_6.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.6216247240618101,
+      "y0": 0.46646799116997795,
+      "x0": 0.7229006622516556,
+      "x1": 0.8291655629139072
+    },
+    "fovea": {
+      "y": 0.6143907284768212,
+      "x": 0.34049668874172184
+    },
+    "height": 1812,
+    "orig_name": "vistel22_right_6.jpg",
+    "eye_id": "vistel22_right",
+    "split": "gallery",
+    "od_fovea_angle_deg": -9.175,
+    "od_diam_ratio": 0.1307
+  },
+  "vistel22_right_7.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.383076710816777,
+      "y0": 0.2307450331125828,
+      "x0": 0.7072185430463577,
+      "x1": 0.8131015452538631
+    },
+    "fovea": {
+      "y": 0.3563562362030905,
+      "x": 0.3246412803532009
+    },
+    "height": 1812,
+    "orig_name": "vistel22_right_7.jpg",
+    "eye_id": "vistel22_right",
+    "split": "gallery",
+    "od_fovea_angle_deg": -6.477,
+    "od_diam_ratio": 0.1291
+  },
+  "vistel23_left_0.png": {
+    "width": 1810,
+    "optic": {
+      "y1": 0.5578828729281768,
+      "y0": 0.3975602209944752,
+      "x0": 0.17280883977900552,
+      "x1": 0.30116685082872924
+    },
+    "fovea": {
+      "y": 0.5411513812154696,
+      "x": 0.6173171270718232
+    },
+    "height": 1810,
+    "orig_name": "vistel23_left_0.jpg",
+    "eye_id": "vistel23_left",
+    "split": "query",
+    "od_fovea_angle_deg": 9.468,
+    "od_diam_ratio": 0.1443
+  },
+  "vistel23_left_1.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.5628780353200883,
+      "y0": 0.4030546357615894,
+      "x0": 0.1718101545253863,
+      "x1": 0.29817052980132447
+    },
+    "fovea": {
+      "y": 0.5396536975717439,
+      "x": 0.6150703642384105
+    },
+    "height": 1812,
+    "orig_name": "vistel23_left_1.jpg",
+    "eye_id": "vistel23_left",
+    "split": "gallery",
+    "od_fovea_angle_deg": 8.483,
+    "od_diam_ratio": 0.1431
+  },
+  "vistel23_left_2.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.5588167770419427,
+      "y0": 0.397673289183223,
+      "x0": 0.1741147902869757,
+      "x1": 0.30283002207505516
+    },
+    "fovea": {
+      "y": 0.5396092715231788,
+      "x": 0.6191302428256071
+    },
+    "height": 1812,
+    "orig_name": "vistel23_left_2.jpg",
+    "eye_id": "vistel23_left",
+    "split": "gallery",
+    "od_fovea_angle_deg": 9.158,
+    "od_diam_ratio": 0.1449
+  },
+  "vistel23_right_0.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.5923454746136865,
+      "y0": 0.42952538631346576,
+      "x0": 0.6947323399558499,
+      "x1": 0.8325800220750552
+    },
+    "fovea": {
+      "y": 0.531912251655629,
+      "x": 0.36309878587196465
+    },
+    "height": 1812,
+    "orig_name": "vistel23_right_0.jpg",
+    "eye_id": "vistel23_right",
+    "split": "query",
+    "od_fovea_angle_deg": -2.998,
+    "od_diam_ratio": 0.1503
+  },
+  "vistel23_right_1.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.5928449227373069,
+      "y0": 0.4335209713024282,
+      "x0": 0.6932339955849889,
+      "x1": 0.8295833333333333
+    },
+    "fovea": {
+      "y": 0.5356581125827814,
+      "x": 0.35685568432671083
+    },
+    "height": 1812,
+    "orig_name": "vistel23_right_1.jpg",
+    "eye_id": "vistel23_right",
+    "split": "gallery",
+    "od_fovea_angle_deg": -3.18,
+    "od_diam_ratio": 0.1478
+  },
+  "vistel24_left_0.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.5218708609271523,
+      "y0": 0.3845226269315673,
+      "x0": 0.1462858719646799,
+      "x1": 0.26715231788079474
+    },
+    "fovea": {
+      "y": 0.5508388520971303,
+      "x": 0.6112720750551877
+    },
+    "height": 1812,
+    "orig_name": "vistel24_left_0.jpg",
+    "eye_id": "vistel24_left",
+    "split": "query",
+    "od_fovea_angle_deg": 13.569,
+    "od_diam_ratio": 0.1291
+  },
+  "vistel24_left_1.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.5274172185430464,
+      "y0": 0.3880711920529802,
+      "x0": 0.150333885209713,
+      "x1": 0.2741970198675497
+    },
+    "fovea": {
+      "y": 0.5486437637969095,
+      "x": 0.6175676048565122
+    },
+    "height": 1812,
+    "orig_name": "vistel24_left_1.jpg",
+    "eye_id": "vistel24_left",
+    "split": "gallery",
+    "od_fovea_angle_deg": 12.641,
+    "od_diam_ratio": 0.1316
+  },
+  "vistel24_left_2.png": {
+    "width": 1814,
+    "optic": {
+      "y1": 0.5103721058434398,
+      "y0": 0.3741730981256891,
+      "x0": 0.0828169790518192,
+      "x1": 0.19506890848952593
+    },
+    "fovea": {
+      "y": 0.544047684674752,
+      "x": 0.5338202866593165
+    },
+    "height": 1814,
+    "orig_name": "vistel24_left_2.jpg",
+    "eye_id": "vistel24_left",
+    "split": "gallery",
+    "od_fovea_angle_deg": 14.453,
+    "od_diam_ratio": 0.1242
+  },
+  "vistel24_left_3.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.5183532008830022,
+      "y0": 0.380158940397351,
+      "x0": 0.15515673289183224,
+      "x1": 0.2778852097130243
+    },
+    "fovea": {
+      "y": 0.5383090507726269,
+      "x": 0.6168852097130243
+    },
+    "height": 1812,
+    "orig_name": "vistel24_left_3.jpg",
+    "eye_id": "vistel24_left",
+    "split": "gallery",
+    "od_fovea_angle_deg": 12.54,
+    "od_diam_ratio": 0.1305
+  },
+  "vistel24_left_4.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.5018896247240618,
+      "y0": 0.3612008830022075,
+      "x0": 0.15565562913907285,
+      "x1": 0.2773863134657837
+    },
+    "fovea": {
+      "y": 0.5420507726269316,
+      "x": 0.6178830022075056
+    },
+    "height": 1812,
+    "orig_name": "vistel24_left_4.jpg",
+    "eye_id": "vistel24_left",
+    "split": "gallery",
+    "od_fovea_angle_deg": 15.394,
+    "od_diam_ratio": 0.1312
+  },
+  "vistel24_left_5.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.6017825607064018,
+      "y0": 0.45544426048565123,
+      "x0": 0.2741445916114791,
+      "x1": 0.3990066225165563
+    },
+    "fovea": {
+      "y": 0.6010333885209713,
+      "x": 0.7376324503311258
+    },
+    "height": 1812,
+    "orig_name": "vistel24_left_5.jpg",
+    "eye_id": "vistel24_left",
+    "split": "gallery",
+    "od_fovea_angle_deg": 10.236,
+    "od_diam_ratio": 0.1356
+  },
+  "vistel24_left_6.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.5213995584988963,
+      "y0": 0.3837041942604857,
+      "x0": 0.1591479028697572,
+      "x1": 0.28137748344370855
+    },
+    "fovea": {
+      "y": 0.544598233995585,
+      "x": 0.6203774834437086
+    },
+    "height": 1812,
+    "orig_name": "vistel24_left_6.jpg",
+    "eye_id": "vistel24_left",
+    "split": "gallery",
+    "od_fovea_angle_deg": 12.955,
+    "od_diam_ratio": 0.13
+  },
+  "vistel24_right_0.png": {
+    "width": 1814,
+    "optic": {
+      "y1": 0.5577673649393605,
+      "y0": 0.4140848952590959,
+      "x0": 0.7363726571113561,
+      "x1": 0.8576047409040795
+    },
+    "fovea": {
+      "y": 0.536813671444322,
+      "x": 0.3666896361631753
+    },
+    "height": 1814,
+    "orig_name": "vistel24_right_0.jpg",
+    "eye_id": "vistel24_right",
+    "split": "query",
+    "od_fovea_angle_deg": -6.745,
+    "od_diam_ratio": 0.1325
+  },
+  "vistel24_right_1.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.5447947019867551,
+      "y0": 0.40061368653421636,
+      "x0": 0.7219028697571743,
+      "x1": 0.8421368653421634
+    },
+    "fovea": {
+      "y": 0.531075055187638,
+      "x": 0.3542163355408388
+    },
+    "height": 1812,
+    "orig_name": "vistel24_right_1.jpg",
+    "eye_id": "vistel24_right",
+    "split": "gallery",
+    "od_fovea_angle_deg": -7.77,
+    "od_diam_ratio": 0.1322
+  },
+  "vistel24_right_2.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.5432980132450331,
+      "y0": 0.40061368653421636,
+      "x0": 0.7233995584988963,
+      "x1": 0.8436335540838852
+    },
+    "fovea": {
+      "y": 0.5273333333333333,
+      "x": 0.3582075055187638
+    },
+    "height": 1812,
+    "orig_name": "vistel24_right_2.jpg",
+    "eye_id": "vistel24_right",
+    "split": "gallery",
+    "od_fovea_angle_deg": -7.418,
+    "od_diam_ratio": 0.1315
+  },
+  "vistel24_right_3.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.5528890728476822,
+      "y0": 0.40754966887417216,
+      "x0": 0.72719646799117,
+      "x1": 0.8505601545253864
+    },
+    "fovea": {
+      "y": 0.5274172185430464,
+      "x": 0.3633485099337749
+    },
+    "height": 1812,
+    "orig_name": "vistel24_right_3.jpg",
+    "eye_id": "vistel24_right",
+    "split": "gallery",
+    "od_fovea_angle_deg": -6.329,
+    "od_diam_ratio": 0.1344
+  },
+  "vistel24_right_4.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.5329111479028698,
+      "y0": 0.3880711920529802,
+      "x0": 0.6213134657836644,
+      "x1": 0.7476738410596027
+    },
+    "fovea": {
+      "y": 0.521923289183223,
+      "x": 0.2554677152317881
+    },
+    "height": 1812,
+    "orig_name": "vistel24_right_4.jpg",
+    "eye_id": "vistel24_right",
+    "split": "gallery",
+    "od_fovea_angle_deg": -8.149,
+    "od_diam_ratio": 0.1356
+  },
+  "vistel24_right_5.png": {
+    "width": 1814,
+    "optic": {
+      "y1": 0.5512816979051819,
+      "y0": 0.4071003307607497,
+      "x0": 0.7169156560088203,
+      "x1": 0.8391455347298787
+    },
+    "fovea": {
+      "y": 0.5315752480705622,
+      "x": 0.35097436604189636
+    },
+    "height": 1814,
+    "orig_name": "vistel24_right_5.jpg",
+    "eye_id": "vistel24_right",
+    "split": "gallery",
+    "od_fovea_angle_deg": -6.993,
+    "od_diam_ratio": 0.1332
+  },
+  "vistel25_left_0.png": {
+    "width": 1816,
+    "optic": {
+      "y1": 0.5697940528634362,
+      "y0": 0.44107819383259916,
+      "x0": 0.1746145374449339,
+      "x1": 0.2993392070484582
+    },
+    "fovea": {
+      "y": 0.5463458149779736,
+      "x": 0.6056629955947137
+    },
+    "height": 1816,
+    "orig_name": "vistel25_left_0.jpg",
+    "eye_id": "vistel25_left",
+    "split": "query",
+    "od_fovea_angle_deg": 6.332,
+    "od_diam_ratio": 0.1267
+  },
+  "vistel25_left_1.png": {
+    "width": 1814,
+    "optic": {
+      "y1": 0.592191289966924,
+      "y0": 0.4639746416758545,
+      "x0": 0.1616427783902977,
+      "x1": 0.28586824696802643
+    },
+    "fovea": {
+      "y": 0.5562706725468578,
+      "x": 0.594436328555678
+    },
+    "height": 1814,
+    "orig_name": "vistel25_left_1.jpg",
+    "eye_id": "vistel25_left",
+    "split": "gallery",
+    "od_fovea_angle_deg": 4.349,
+    "od_diam_ratio": 0.1262
+  },
+  "vistel25_left_2.png": {
+    "width": 1814,
+    "optic": {
+      "y1": 0.5722353914002205,
+      "y0": 0.4430209481808159,
+      "x0": 0.1746141124586549,
+      "x1": 0.29634509371554574
+    },
+    "fovea": {
+      "y": 0.5398070562293275,
+      "x": 0.6066593164277839
+    },
+    "height": 1814,
+    "orig_name": "vistel25_left_2.jpg",
+    "eye_id": "vistel25_left",
+    "split": "gallery",
+    "od_fovea_angle_deg": 4.955,
+    "od_diam_ratio": 0.1255
+  },
+  "vistel25_left_3.png": {
+    "width": 1814,
+    "optic": {
+      "y1": 0.5996747519294376,
+      "y0": 0.47594818081587653,
+      "x0": 0.06286108048511577,
+      "x1": 0.18060088202866595
+    },
+    "fovea": {
+      "y": 0.5759771223814774,
+      "x": 0.4844294377067255
+    },
+    "height": 1814,
+    "orig_name": "vistel25_left_3.jpg",
+    "eye_id": "vistel25_left",
+    "split": "gallery",
+    "od_fovea_angle_deg": 6.007,
+    "od_diam_ratio": 0.1207
+  },
+  "vistel25_left_4.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.5933443708609271,
+      "y0": 0.46898178807947016,
+      "x0": 0.053940397350993374,
+      "x1": 0.16931291390728478
+    },
+    "fovea": {
+      "y": 0.5646261037527595,
+      "x": 0.4754746136865342
+    },
+    "height": 1812,
+    "orig_name": "vistel25_left_4.jpg",
+    "eye_id": "vistel25_left",
+    "split": "gallery",
+    "od_fovea_angle_deg": 5.255,
+    "od_diam_ratio": 0.1199
+  },
+  "vistel25_left_5.png": {
+    "width": 1814,
+    "optic": {
+      "y1": 0.594239250275634,
+      "y0": 0.46901598676957,
+      "x0": 0.05737320837927233,
+      "x1": 0.1746141124586549
+    },
+    "fovea": {
+      "y": 0.5677976846747519,
+      "x": 0.47794377067254684
+    },
+    "height": 1814,
+    "orig_name": "vistel25_left_5.jpg",
+    "eye_id": "vistel25_left",
+    "split": "gallery",
+    "od_fovea_angle_deg": 5.707,
+    "od_diam_ratio": 0.1212
+  },
+  "vistel25_left_6.png": {
+    "width": 1816,
+    "optic": {
+      "y1": 0.5837632158590309,
+      "y0": 0.45554625550660793,
+      "x0": 0.17261894273127754,
+      "x1": 0.2993392070484582
+    },
+    "fovea": {
+      "y": 0.5450985682819383,
+      "x": 0.6094047356828194
+    },
+    "height": 1816,
+    "orig_name": "vistel25_left_6.jpg",
+    "eye_id": "vistel25_left",
+    "split": "gallery",
+    "od_fovea_angle_deg": 3.898,
+    "od_diam_ratio": 0.1275
+  },
+  "vistel25_left_7.png": {
+    "width": 1814,
+    "optic": {
+      "y1": 0.5672464167585446,
+      "y0": 0.4375330760749724,
+      "x0": 0.18010198456449833,
+      "x1": 0.30632304299889745
+    },
+    "fovea": {
+      "y": 0.5430498897464168,
+      "x": 0.6104010474090408
+    },
+    "height": 1814,
+    "orig_name": "vistel25_left_7.jpg",
+    "eye_id": "vistel25_left",
+    "split": "gallery",
+    "od_fovea_angle_deg": 6.319,
+    "od_diam_ratio": 0.128
+  },
+  "vistel25_left_8.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.5653752759381897,
+      "y0": 0.42952538631346576,
+      "x0": 0.5064403973509933,
+      "x1": 0.6417908388520971
+    },
+    "fovea": {
+      "y": 0.5334105960264901,
+      "x": 0.9182353752759381
+    },
+    "height": 1812,
+    "orig_name": "vistel25_left_8.jpg",
+    "eye_id": "vistel25_left",
+    "split": "gallery",
+    "od_fovea_angle_deg": 5.966,
+    "od_diam_ratio": 0.1356
+  },
+  "vistel25_left_9.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.23203973509933776,
+      "y0": 0.12078587196467991,
+      "x0": 0.09329359823399559,
+      "x1": 0.19057836644591614
+    },
+    "fovea": {
+      "y": 0.19811479028697573,
+      "x": 0.48991611479028696
+    },
+    "height": 1812,
+    "orig_name": "vistel25_left_9.jpg",
+    "eye_id": "vistel25_left",
+    "split": "gallery",
+    "od_fovea_angle_deg": 3.569,
+    "od_diam_ratio": 0.1043
+  },
+  "vistel25_left_10.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.5638769315673289,
+      "y0": 0.43202262693156734,
+      "x0": 0.17131070640176602,
+      "x1": 0.29617273730684324
+    },
+    "fovea": {
+      "y": 0.5456470750551876,
+      "x": 0.6105753311258277
+    },
+    "height": 1812,
+    "orig_name": "vistel25_left_10.jpg",
+    "eye_id": "vistel25_left",
+    "split": "gallery",
+    "od_fovea_angle_deg": 7.214,
+    "od_diam_ratio": 0.1284
+  },
+  "vistel25_left_11.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.44350993377483444,
+      "y0": 0.3171495584988962,
+      "x0": 0.24472958057395142,
+      "x1": 0.3735871964679912
+    },
+    "fovea": {
+      "y": 0.41354304635761585,
+      "x": 0.681996412803532
+    },
+    "height": 1812,
+    "orig_name": "vistel25_left_11.jpg",
+    "eye_id": "vistel25_left",
+    "split": "gallery",
+    "od_fovea_angle_deg": 5.091,
+    "od_diam_ratio": 0.1276
+  },
+  "vistel25_right_0.png": {
+    "width": 1814,
+    "optic": {
+      "y1": 0.5548875413450938,
+      "y0": 0.4180385887541345,
+      "x0": 0.6872414553472987,
+      "x1": 0.8016152149944873
+    },
+    "fovea": {
+      "y": 0.5361582138919514,
+      "x": 0.3556074972436604
+    },
+    "height": 1814,
+    "orig_name": "vistel25_right_0.jpg",
+    "eye_id": "vistel25_right",
+    "split": "query",
+    "od_fovea_angle_deg": -7.283,
+    "od_diam_ratio": 0.1256
+  },
+  "vistel25_right_1.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.5493929359823401,
+      "y0": 0.4140424944812362,
+      "x0": 0.6857422737306843,
+      "x1": 0.7966197571743929
+    },
+    "fovea": {
+      "y": 0.5344094922737307,
+      "x": 0.3606015452538631
+    },
+    "height": 1812,
+    "orig_name": "vistel25_right_1.jpg",
+    "eye_id": "vistel25_right",
+    "split": "gallery",
+    "od_fovea_angle_deg": -7.883,
+    "od_diam_ratio": 0.1231
+  },
+  "vistel25_right_2.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.5448979028697571,
+      "y0": 0.41004690949227374,
+      "x0": 0.6952317880794702,
+      "x1": 0.8046109271523179
+    },
+    "fovea": {
+      "y": 0.5341597682119205,
+      "x": 0.363598233995585
+    },
+    "height": 1812,
+    "orig_name": "vistel25_right_2.jpg",
+    "eye_id": "vistel25_right",
+    "split": "gallery",
+    "od_fovea_angle_deg": -8.348,
+    "od_diam_ratio": 0.1221
+  },
+  "vistel25_right_3.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.5424006622516556,
+      "y0": 0.4085485651214128,
+      "x0": 0.6917356512141281,
+      "x1": 0.8036120309050773
+    },
+    "fovea": {
+      "y": 0.5306636313465783,
+      "x": 0.363598233995585
+    },
+    "height": 1812,
+    "orig_name": "vistel25_right_3.jpg",
+    "eye_id": "vistel25_right",
+    "split": "gallery",
+    "od_fovea_angle_deg": -8.177,
+    "od_diam_ratio": 0.1229
+  },
+  "vistel25_right_4.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.567373068432671,
+      "y0": 0.4285264900662252,
+      "x0": 0.7331898454746136,
+      "x1": 0.845066225165563
+    },
+    "fovea": {
+      "y": 0.5643763796909491,
+      "x": 0.4063010485651214
+    },
+    "height": 1812,
+    "orig_name": "vistel25_right_4.jpg",
+    "eye_id": "vistel25_right",
+    "split": "gallery",
+    "od_fovea_angle_deg": -9.844,
+    "od_diam_ratio": 0.1254
+  },
+  "vistel25_right_5.png": {
+    "width": 1814,
+    "optic": {
+      "y1": 0.5563858875413451,
+      "y0": 0.4200363836824697,
+      "x0": 0.6922359426681367,
+      "x1": 0.8061102535832415
+    },
+    "fovea": {
+      "y": 0.5448985667034179,
+      "x": 0.36185060639470784
+    },
+    "height": 1814,
+    "orig_name": "vistel25_right_5.jpg",
+    "eye_id": "vistel25_right",
+    "split": "gallery",
+    "od_fovea_angle_deg": -8.327,
+    "od_diam_ratio": 0.1251
+  },
+  "vistel25_right_6.png": {
+    "width": 1814,
+    "optic": {
+      "y1": 0.5492861080485115,
+      "y0": 0.41258820286659315,
+      "x0": 0.6914718853362734,
+      "x1": 0.8022271223814774
+    },
+    "fovea": {
+      "y": 0.5350675303197354,
+      "x": 0.35721058434399117
+    },
+    "height": 1814,
+    "orig_name": "vistel25_right_6.jpg",
+    "eye_id": "vistel25_right",
+    "split": "gallery",
+    "od_fovea_angle_deg": -7.909,
+    "od_diam_ratio": 0.1237
+  },
+  "vistel25_right_7.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.5528890728476822,
+      "y0": 0.41254415011037526,
+      "x0": 0.3331318984547461,
+      "x1": 0.45000275938189843
+    },
+    "fovea": {
+      "y": 0.5271120002452784,
+      "x": 0.058601913171449624
+    },
+    "height": 1812,
+    "orig_name": "vistel25_right_7.jpg",
+    "eye_id": "vistel25_right",
+    "split": "gallery",
+    "od_fovea_angle_deg": -7.595,
+    "od_diam_ratio": 0.1286
+  },
+  "vistel25_right_8.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.6333002207505518,
+      "y0": 0.49345474613686535,
+      "x0": 0.5718681015452538,
+      "x1": 0.6907367549668875
+    },
+    "fovea": {
+      "y": 0.6235609823399558,
+      "x": 0.24073399558498895
+    },
+    "height": 1812,
+    "orig_name": "vistel25_right_8.jpg",
+    "eye_id": "vistel25_right",
+    "split": "gallery",
+    "od_fovea_angle_deg": -8.76,
+    "od_diam_ratio": 0.1294
+  },
+  "vistel2_left_0.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.5562693156732892,
+      "y0": 0.3811567328918323,
+      "x0": 0.13669757174392938,
+      "x1": 0.2674083885209713
+    },
+    "fovea": {
+      "y": 0.5395562913907285,
+      "x": 0.6168852097130243
+    },
+    "height": 1812,
+    "orig_name": "vistel2_left_0.jpg",
+    "eye_id": "vistel2_left",
+    "split": "query",
+    "od_fovea_angle_deg": 9.691,
+    "od_diam_ratio": 0.1529
+  },
+  "vistel2_left_1.png": {
+    "width": 2066,
+    "optic": {
+      "y1": 0.5718906098741529,
+      "y0": 0.42667231364956437,
+      "x0": 0.08932671829622457,
+      "x1": 0.1936243949661181
+    },
+    "fovea": {
+      "y": 0.5828693126815101,
+      "x": 0.5242330590513068
+    },
+    "height": 2066,
+    "orig_name": "vistel2_left_1.jpg",
+    "eye_id": "vistel2_left",
+    "split": "gallery",
+    "od_fovea_angle_deg": 12.319,
+    "od_diam_ratio": 0.1248
+  },
+  "vistel2_right_0.png": {
+    "width": 1810,
+    "optic": {
+      "y1": 0.6153193370165746,
+      "y0": 0.43801546961325966,
+      "x0": 0.6917348066298342,
+      "x1": 0.830081767955801
+    },
+    "fovea": {
+      "y": 0.5341591160220994,
+      "x": 0.35785414364640883
+    },
+    "height": 1810,
+    "orig_name": "vistel2_right_0.jpg",
+    "eye_id": "vistel2_right",
+    "split": "query",
+    "od_fovea_angle_deg": -1.065,
+    "od_diam_ratio": 0.1578
+  },
+  "vistel2_right_1.png": {
+    "width": 1810,
+    "optic": {
+      "y1": 0.6023337016574585,
+      "y0": 0.4385149171270718,
+      "x0": 0.7002254143646408,
+      "x1": 0.836075138121547
+    },
+    "fovea": {
+      "y": 0.5319116022099447,
+      "x": 0.3658453038674033
+    },
+    "height": 1810,
+    "orig_name": "vistel2_right_1.jpg",
+    "eye_id": "vistel2_right",
+    "split": "gallery",
+    "od_fovea_angle_deg": -1.636,
+    "od_diam_ratio": 0.1498
+  },
+  "vistel2_right_2.png": {
+    "width": 2070,
+    "optic": {
+      "y1": 0.634755072463768,
+      "y0": 0.4775594202898551,
+      "x0": 0.7590144927536232,
+      "x1": 0.8772855072463768
+    },
+    "fovea": {
+      "y": 0.5831050724637681,
+      "x": 0.45036207729468597
+    },
+    "height": 2070,
+    "orig_name": "vistel2_right_2.jpg",
+    "eye_id": "vistel2_right",
+    "split": "gallery",
+    "od_fovea_angle_deg": -4.191,
+    "od_diam_ratio": 0.1377
+  },
+  "vistel3_left_0.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.5852052980132451,
+      "y0": 0.435037527593819,
+      "x0": 0.14817218543046357,
+      "x1": 0.2718984547461369
+    },
+    "fovea": {
+      "y": 0.5527770419426049,
+      "x": 0.6176335540838852
+    },
+    "height": 1812,
+    "orig_name": "vistel3_left_0.jpg",
+    "eye_id": "vistel3_left",
+    "split": "query",
+    "od_fovea_angle_deg": 5.974,
+    "od_diam_ratio": 0.1369
+  },
+  "vistel3_left_1.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.5896953642384106,
+      "y0": 0.4295496688741722,
+      "x0": 0.154158940397351,
+      "x1": 0.29734216335540836
+    },
+    "fovea": {
+      "y": 0.5490353200883002,
+      "x": 0.625615894039735
+    },
+    "height": 1812,
+    "orig_name": "vistel3_left_1.jpg",
+    "eye_id": "vistel3_left",
+    "split": "gallery",
+    "od_fovea_angle_deg": 5.629,
+    "od_diam_ratio": 0.1517
+  },
+  "vistel3_left_2.png": {
+    "width": 1810,
+    "optic": {
+      "y1": 0.6288044198895028,
+      "y0": 0.47547403314917125,
+      "x0": 0.2502232044198895,
+      "x1": 0.3820773480662984
+    },
+    "fovea": {
+      "y": 0.6000861878453039,
+      "x": 0.7192044198895028
+    },
+    "height": 1810,
+    "orig_name": "vistel3_left_2.jpg",
+    "eye_id": "vistel3_left",
+    "split": "gallery",
+    "od_fovea_angle_deg": 6.784,
+    "od_diam_ratio": 0.1426
+  },
+  "vistel3_right_0.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.6091523178807947,
+      "y0": 0.40410596026490064,
+      "x0": 0.6510596026490066,
+      "x1": 0.8161942604856512
+    },
+    "fovea": {
+      "y": 0.5527770419426049,
+      "x": 0.3502251655629139
+    },
+    "height": 1812,
+    "orig_name": "vistel3_right_0.jpg",
+    "eye_id": "vistel3_right",
+    "split": "query",
+    "od_fovea_angle_deg": -6.863,
+    "od_diam_ratio": 0.1851
+  },
+  "vistel3_right_1.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.5867019867549669,
+      "y0": 0.38315231788079473,
+      "x0": 0.6580441501103753,
+      "x1": 0.8176909492273731
+    },
+    "fovea": {
+      "y": 0.5383090507726269,
+      "x": 0.35346799116997796
+    },
+    "height": 1812,
+    "orig_name": "vistel3_right_1.jpg",
+    "eye_id": "vistel3_right",
+    "split": "gallery",
+    "od_fovea_angle_deg": -7.906,
+    "od_diam_ratio": 0.1816
+  },
+  "vistel3_right_2.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.6402924944812363,
+      "y0": 0.44251103752759385,
+      "x0": 0.6452869757174393,
+      "x1": 0.7921247240618102
+    },
+    "fovea": {
+      "y": 0.5881001655629139,
+      "x": 0.3246412803532009
+    },
+    "height": 1812,
+    "orig_name": "vistel3_right_2.jpg",
+    "eye_id": "vistel3_right",
+    "split": "gallery",
+    "od_fovea_angle_deg": -6.758,
+    "od_diam_ratio": 0.1723
+  },
+  "vistel3_right_3.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.5118675496688742,
+      "y0": 0.31330684326710817,
+      "x0": 0.6131434878587196,
+      "x1": 0.7583222958057395
+    },
+    "fovea": {
+      "y": 0.45050331125827814,
+      "x": 0.2913554083885209
+    },
+    "height": 1812,
+    "orig_name": "vistel3_right_3.jpg",
+    "eye_id": "vistel3_right",
+    "split": "gallery",
+    "od_fovea_angle_deg": -5.492,
+    "od_diam_ratio": 0.1719
+  },
+  "vistel3_right_4.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.5862030905077263,
+      "y0": 0.37966004415011034,
+      "x0": 0.5862030905077263,
+      "x1": 0.7483443708609272
+    },
+    "fovea": {
+      "y": 0.52458940397351,
+      "x": 0.2778852097130243
+    },
+    "height": 1812,
+    "orig_name": "vistel3_right_4.jpg",
+    "eye_id": "vistel3_right",
+    "split": "gallery",
+    "od_fovea_angle_deg": -6.106,
+    "od_diam_ratio": 0.1843
+  },
+  "vistel4_left_0.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.6073289183222959,
+      "y0": 0.45949227373068435,
+      "x0": 0.1663162251655629,
+      "x1": 0.29067880794701983
+    },
+    "fovea": {
+      "y": 0.5458967991169977,
+      "x": 0.6135720198675497
+    },
+    "height": 1812,
+    "orig_name": "vistel4_left_0.jpg",
+    "eye_id": "vistel4_left",
+    "split": "query",
+    "od_fovea_angle_deg": 1.857,
+    "od_diam_ratio": 0.1361
+  },
+  "vistel4_left_1.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.6107019867549669,
+      "y0": 0.46203090507726274,
+      "x0": 0.16064459161147904,
+      "x1": 0.28087858719646797
+    },
+    "fovea": {
+      "y": 0.5433509933774835,
+      "x": 0.6138918322295804
+    },
+    "height": 1812,
+    "orig_name": "vistel4_left_1.jpg",
+    "eye_id": "vistel4_left",
+    "split": "gallery",
+    "od_fovea_angle_deg": 1.018,
+    "od_diam_ratio": 0.1345
+  },
+  "vistel4_left_2.png": {
+    "width": 1810,
+    "optic": {
+      "y1": 0.6097723756906077,
+      "y0": 0.4634342541436464,
+      "x0": 0.17075801104972377,
+      "x1": 0.2946209944751381
+    },
+    "fovea": {
+      "y": 0.542846408839779,
+      "x": 0.6205104972375691
+    },
+    "height": 1810,
+    "orig_name": "vistel4_left_2.jpg",
+    "eye_id": "vistel4_left",
+    "split": "gallery",
+    "od_fovea_angle_deg": 0.922,
+    "od_diam_ratio": 0.1351
+  },
+  "vistel4_left_3.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.5793598233995585,
+      "y0": 0.4310237306843267,
+      "x0": 0.18129966887417218,
+      "x1": 0.30616169977924945
+    },
+    "fovea": {
+      "y": 0.5261685982339956,
+      "x": 0.6273068432671082
+    },
+    "height": 1812,
+    "orig_name": "vistel4_left_3.jpg",
+    "eye_id": "vistel4_left",
+    "split": "gallery",
+    "od_fovea_angle_deg": 3.13,
+    "od_diam_ratio": 0.1366
+  },
+  "vistel4_left_4.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.7306926048565122,
+      "y0": 0.5823565121412804,
+      "x0": 0.268203642384106,
+      "x1": 0.39206677704194265
+    },
+    "fovea": {
+      "y": 0.6974793046357616,
+      "x": 0.6917356512141281
+    },
+    "height": 1812,
+    "orig_name": "vistel4_left_4.jpg",
+    "eye_id": "vistel4_left",
+    "split": "gallery",
+    "od_fovea_angle_deg": 6.462,
+    "od_diam_ratio": 0.1361
+  },
+  "vistel4_left_5.png": {
+    "width": 1810,
+    "optic": {
+      "y1": 0.581356906077348,
+      "y0": 0.4360176795580111,
+      "x0": 0.11037790055248618,
+      "x1": 0.22525082872928176
+    },
+    "fovea": {
+      "y": 0.5349082872928177,
+      "x": 0.545396685082873
+    },
+    "height": 1810,
+    "orig_name": "vistel4_left_5.jpg",
+    "eye_id": "vistel4_left",
+    "split": "gallery",
+    "od_fovea_angle_deg": 3.972,
+    "od_diam_ratio": 0.1301
+  },
+  "vistel4_right_0.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.5921898454746137,
+      "y0": 0.435037527593819,
+      "x0": 0.6859823399558499,
+      "x1": 0.8196865342163355
+    },
+    "fovea": {
+      "y": 0.5452935982339956,
+      "x": 0.35795805739514347
+    },
+    "height": 1812,
+    "orig_name": "vistel4_right_0.jpg",
+    "eye_id": "vistel4_right",
+    "split": "query",
+    "od_fovea_angle_deg": -4.587,
+    "od_diam_ratio": 0.1454
+  },
+  "vistel4_right_1.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.5827108167770418,
+      "y0": 0.42156732891832227,
+      "x0": 0.6889757174392935,
+      "x1": 0.8221810154525386
+    },
+    "fovea": {
+      "y": 0.5360640176600441,
+      "x": 0.3624481236203091
+    },
+    "height": 1812,
+    "orig_name": "vistel4_right_1.jpg",
+    "eye_id": "vistel4_right",
+    "split": "gallery",
+    "od_fovea_angle_deg": -4.932,
+    "od_diam_ratio": 0.1472
+  },
+  "vistel4_right_2.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.5568846578366446,
+      "y0": 0.4025551876379691,
+      "x0": 0.6792494481236204,
+      "x1": 0.8106043046357616
+    },
+    "fovea": {
+      "y": 0.5321619757174393,
+      "x": 0.3586037527593819
+    },
+    "height": 1812,
+    "orig_name": "vistel4_right_2.jpg",
+    "eye_id": "vistel4_right",
+    "split": "gallery",
+    "od_fovea_angle_deg": -7.73,
+    "od_diam_ratio": 0.1428
+  },
+  "vistel4_right_3.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.5843543046357615,
+      "y0": 0.4220336644591612,
+      "x0": 0.6852428256070641,
+      "x1": 0.8230905077262692
+    },
+    "fovea": {
+      "y": 0.5359078366445916,
+      "x": 0.35885347682119206
+    },
+    "height": 1812,
+    "orig_name": "vistel4_right_3.jpg",
+    "eye_id": "vistel4_right",
+    "split": "gallery",
+    "od_fovea_angle_deg": -4.731,
+    "od_diam_ratio": 0.1501
+  },
+  "vistel4_right_4.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.5827108167770418,
+      "y0": 0.4295496688741722,
+      "x0": 0.688476821192053,
+      "x1": 0.8201854304635762
+    },
+    "fovea": {
+      "y": 0.5410529801324504,
+      "x": 0.3646931567328918
+    },
+    "height": 1812,
+    "orig_name": "vistel4_right_4.jpg",
+    "eye_id": "vistel4_right",
+    "split": "gallery",
+    "od_fovea_angle_deg": -5.122,
+    "od_diam_ratio": 0.1424
+  },
+  "vistel4_right_5.png": {
+    "width": 1810,
+    "optic": {
+      "y1": 0.5872972375690608,
+      "y0": 0.42747403314917126,
+      "x0": 0.6811933701657459,
+      "x1": 0.814046408839779
+    },
+    "fovea": {
+      "y": 0.5383513812154695,
+      "x": 0.3548044198895028
+    },
+    "height": 1810,
+    "orig_name": "vistel4_right_5.jpg",
+    "eye_id": "vistel4_right",
+    "split": "gallery",
+    "od_fovea_angle_deg": -4.507,
+    "od_diam_ratio": 0.1463
+  },
+  "vistel5_left_0.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.5542737306843267,
+      "y0": 0.38764238410596025,
+      "x0": 0.43403973509933774,
+      "x1": 0.5782207505518764
+    },
+    "fovea": {
+      "y": 0.5435474613686534,
+      "x": 0.8578520971302429
+    },
+    "height": 1812,
+    "orig_name": "vistel5_left_0.jpg",
+    "eye_id": "vistel5_left",
+    "split": "query",
+    "od_fovea_angle_deg": 11.661,
+    "od_diam_ratio": 0.1554
+  },
+  "vistel5_left_1.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.5398057395143488,
+      "y0": 0.3776644591611479,
+      "x0": 0.4759470198675496,
+      "x1": 0.6191302428256071
+    },
+    "fovea": {
+      "y": 0.5430485651214129,
+      "x": 0.8955187637969094
+    },
+    "height": 1812,
+    "orig_name": "vistel5_left_1.jpg",
+    "eye_id": "vistel5_left",
+    "split": "gallery",
+    "od_fovea_angle_deg": 13.62,
+    "od_diam_ratio": 0.1527
+  },
+  "vistel5_right_0.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.6073289183222959,
+      "y0": 0.4390149006622517,
+      "x0": 0.38457505518763796,
+      "x1": 0.5438990066225166
+    },
+    "fovea": {
+      "y": 0.5221730132450332,
+      "x": 0.10138796909492274
+    },
+    "height": 1812,
+    "orig_name": "vistel5_right_0.jpg",
+    "eye_id": "vistel5_right",
+    "split": "query",
+    "od_fovea_angle_deg": 0.158,
+    "od_diam_ratio": 0.1638
+  },
+  "vistel5_right_1.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.5936865342163355,
+      "y0": 0.4315452538631347,
+      "x0": 0.3781633554083885,
+      "x1": 0.5333200883002207
+    },
+    "fovea": {
+      "y": 0.5233421633554084,
+      "x": 0.09479028697571744
+    },
+    "height": 1812,
+    "orig_name": "vistel5_right_1.jpg",
+    "eye_id": "vistel5_right",
+    "split": "gallery",
+    "od_fovea_angle_deg": -1.702,
+    "od_diam_ratio": 0.1586
+  },
+  "vistel7_left_0.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.5517792494481236,
+      "y0": 0.40660044150110375,
+      "x0": 0.16413686534216335,
+      "x1": 0.2803796909492274
+    },
+    "fovea": {
+      "y": 0.5373112582781456,
+      "x": 0.6161368653421634
+    },
+    "height": 1812,
+    "orig_name": "vistel7_left_0.jpg",
+    "eye_id": "vistel7_left",
+    "split": "query",
+    "od_fovea_angle_deg": 8.394,
+    "od_diam_ratio": 0.1307
+  },
+  "vistel7_left_1.png": {
+    "width": 1810,
+    "optic": {
+      "y1": 0.5638232044198894,
+      "y0": 0.410492817679558,
+      "x0": 0.15177900552486187,
+      "x1": 0.27164640883977903
+    },
+    "fovea": {
+      "y": 0.5425966850828728,
+      "x": 0.5987845303867403
+    },
+    "height": 1810,
+    "orig_name": "vistel7_left_1.jpg",
+    "eye_id": "vistel7_left",
+    "split": "gallery",
+    "od_fovea_angle_deg": 8.151,
+    "od_diam_ratio": 0.1366
+  },
+  "vistel7_left_2.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.584853752759382,
+      "y0": 0.4245309050772627,
+      "x0": 0.15682671081677704,
+      "x1": 0.2996688741721854
+    },
+    "fovea": {
+      "y": 0.5384050772626932,
+      "x": 0.6160692604856512
+    },
+    "height": 1812,
+    "orig_name": "vistel7_left_2.jpg",
+    "eye_id": "vistel7_left",
+    "split": "gallery",
+    "od_fovea_angle_deg": 4.968,
+    "od_diam_ratio": 0.1516
+  },
+  "vistel7_right_0.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.6293046357615893,
+      "y0": 0.4674834437086093,
+      "x0": 0.7002262693156732,
+      "x1": 0.8190949227373068
+    },
+    "fovea": {
+      "y": 0.5369067328918322,
+      "x": 0.36809326710816775
+    },
+    "height": 1812,
+    "orig_name": "vistel7_right_0.jpg",
+    "eye_id": "vistel7_right",
+    "split": "query",
+    "od_fovea_angle_deg": 1.68,
+    "od_diam_ratio": 0.1403
+  },
+  "vistel7_right_1.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.6206799116997793,
+      "y0": 0.45953642384105964,
+      "x0": 0.702944812362031,
+      "x1": 0.8221810154525386
+    },
+    "fovea": {
+      "y": 0.5386114790286975,
+      "x": 0.3654415011037528
+    },
+    "height": 1812,
+    "orig_name": "vistel7_right_1.jpg",
+    "eye_id": "vistel7_right",
+    "split": "gallery",
+    "od_fovea_angle_deg": 0.216,
+    "od_diam_ratio": 0.1402
+  },
+  "vistel7_right_2.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.6262555187637968,
+      "y0": 0.4644343267108168,
+      "x0": 0.7066666666666667,
+      "x1": 0.8250358719646799
+    },
+    "fovea": {
+      "y": 0.5373537527593819,
+      "x": 0.3662927704194261
+    },
+    "height": 1812,
+    "orig_name": "vistel7_right_2.jpg",
+    "eye_id": "vistel7_right",
+    "split": "gallery",
+    "od_fovea_angle_deg": 1.146,
+    "od_diam_ratio": 0.1401
+  },
+  "vistel7_right_3.png": {
+    "width": 1810,
+    "optic": {
+      "y1": 0.6118232044198896,
+      "y0": 0.4554961325966851,
+      "x0": 0.7092154696132595,
+      "x1": 0.8245878453038675
+    },
+    "fovea": {
+      "y": 0.558382320441989,
+      "x": 0.36784309392265196
+    },
+    "height": 1810,
+    "orig_name": "vistel7_right_3.jpg",
+    "eye_id": "vistel7_right",
+    "split": "gallery",
+    "od_fovea_angle_deg": -3.545,
+    "od_diam_ratio": 0.1358
+  },
+  "vistel7_right_4.png": {
+    "width": 1810,
+    "optic": {
+      "y1": 0.6357966850828729,
+      "y0": 0.4819668508287293,
+      "x0": 0.8111027624309393,
+      "x1": 0.9164861878453038
+    },
+    "fovea": {
+      "y": 0.5883491712707183,
+      "x": 0.468232044198895
+    },
+    "height": 1810,
+    "orig_name": "vistel7_right_4.jpg",
+    "eye_id": "vistel7_right",
+    "split": "gallery",
+    "od_fovea_angle_deg": -4.26,
+    "od_diam_ratio": 0.1296
+  },
+  "vistel8_left_0.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.5838548565121412,
+      "y0": 0.4385154525386314,
+      "x0": 0.0928973509933775,
+      "x1": 0.2202566225165563
+    },
+    "fovea": {
+      "y": 0.5718681015452538,
+      "x": 0.5136823951434879
+    },
+    "height": 1812,
+    "orig_name": "vistel8_left_0.jpg",
+    "eye_id": "vistel8_left",
+    "split": "query",
+    "od_fovea_angle_deg": 9.644,
+    "od_diam_ratio": 0.1363
+  },
+  "vistel8_left_1.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.5921898454746137,
+      "y0": 0.445514348785872,
+      "x0": 0.07433554083885209,
+      "x1": 0.20255187637969094
+    },
+    "fovea": {
+      "y": 0.5804657836644592,
+      "x": 0.49465562913907285
+    },
+    "height": 1812,
+    "orig_name": "vistel8_left_1.jpg",
+    "eye_id": "vistel8_left",
+    "split": "gallery",
+    "od_fovea_angle_deg": 9.813,
+    "od_diam_ratio": 0.1374
+  },
+  "vistel8_left_2.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.601335540838852,
+      "y0": 0.45649558498896253,
+      "x0": 0.08490618101545255,
+      "x1": 0.20976821192052977
+    },
+    "fovea": {
+      "y": 0.5748647902869757,
+      "x": 0.5014459161147903
+    },
+    "height": 1812,
+    "orig_name": "vistel8_left_2.jpg",
+    "eye_id": "vistel8_left",
+    "split": "gallery",
+    "od_fovea_angle_deg": 7.393,
+    "od_diam_ratio": 0.1349
+  },
+  "vistel8_left_3.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.48296633554083884,
+      "y0": 0.3401241721854305,
+      "x0": 0.21276490066225165,
+      "x1": 0.3496136865342163
+    },
+    "fovea": {
+      "y": 0.4505022075055188,
+      "x": 0.6445378035320087
+    },
+    "height": 1812,
+    "orig_name": "vistel8_left_3.jpg",
+    "eye_id": "vistel8_left",
+    "split": "gallery",
+    "od_fovea_angle_deg": 6.12,
+    "od_diam_ratio": 0.1398
+  },
+  "vistel8_right_0.png": {
+    "width": 1810,
+    "optic": {
+      "y1": 0.5823558011049723,
+      "y0": 0.4315226519337017,
+      "x0": 0.668260773480663,
+      "x1": 0.797617679558011
+    },
+    "fovea": {
+      "y": 0.5356574585635359,
+      "x": 0.36085082872928176
+    },
+    "height": 1810,
+    "orig_name": "vistel8_right_0.jpg",
+    "eye_id": "vistel8_right",
+    "split": "query",
+    "od_fovea_angle_deg": -4.413,
+    "od_diam_ratio": 0.1401
+  },
+  "vistel8_right_1.png": {
+    "width": 1810,
+    "optic": {
+      "y1": 0.6052773480662984,
+      "y0": 0.46143646408839784,
+      "x0": 0.7800839779005525,
+      "x1": 0.8999513812154696
+    },
+    "fovea": {
+      "y": 0.5740618784530388,
+      "x": 0.4771690607734807
+    },
+    "height": 1810,
+    "orig_name": "vistel8_right_1.jpg",
+    "eye_id": "vistel8_right",
+    "split": "gallery",
+    "od_fovea_angle_deg": -6.401,
+    "od_diam_ratio": 0.1319
+  },
+  "vistel8_right_2.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.6056600441501103,
+      "y0": 0.4614790286975718,
+      "x0": 0.7727902869757175,
+      "x1": 0.893523178807947
+    },
+    "fovea": {
+      "y": 0.5712362030905077,
+      "x": 0.4717064017660044
+    },
+    "height": 1812,
+    "orig_name": "vistel8_right_2.jpg",
+    "eye_id": "vistel8_right",
+    "split": "gallery",
+    "od_fovea_angle_deg": -5.949,
+    "od_diam_ratio": 0.1325
+  },
+  "vistel8_right_3.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.5997847682119205,
+      "y0": 0.45344646799116994,
+      "x0": 0.797566225165563,
+      "x1": 0.9179332229580575
+    },
+    "fovea": {
+      "y": 0.5783084988962472,
+      "x": 0.5006443156732892
+    },
+    "height": 1812,
+    "orig_name": "vistel8_right_3.jpg",
+    "eye_id": "vistel8_right",
+    "split": "gallery",
+    "od_fovea_angle_deg": -8.237,
+    "od_diam_ratio": 0.1334
+  },
+  "vistel9_left_0.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.583355408388521,
+      "y0": 0.4310237306843267,
+      "x0": 0.05443984547461368,
+      "x1": 0.1688134657836645
+    },
+    "fovea": {
+      "y": 0.5666238962472406,
+      "x": 0.4952028145695364
+    },
+    "height": 1812,
+    "orig_name": "vistel9_left_0.jpg",
+    "eye_id": "vistel9_left",
+    "split": "query",
+    "od_fovea_angle_deg": 8.808,
+    "od_diam_ratio": 0.1334
+  },
+  "vistel9_left_1.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.5838024282560705,
+      "y0": 0.4289735099337748,
+      "x0": 0.05988134657836644,
+      "x1": 0.1782505518763797
+    },
+    "fovea": {
+      "y": 0.5743129139072848,
+      "x": 0.5031415562913907
+    },
+    "height": 1812,
+    "orig_name": "vistel9_left_1.jpg",
+    "eye_id": "vistel9_left",
+    "split": "gallery",
+    "od_fovea_angle_deg": 10.029,
+    "od_diam_ratio": 0.1366
+  },
+  "vistel9_left_2.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.5812141280353201,
+      "y0": 0.435037527593819,
+      "x0": 0.05637527593818985,
+      "x1": 0.17211920529801325
+    },
+    "fovea": {
+      "y": 0.5722339955849889,
+      "x": 0.4959028697571744
+    },
+    "height": 1812,
+    "orig_name": "vistel9_left_2.jpg",
+    "eye_id": "vistel9_left",
+    "split": "gallery",
+    "od_fovea_angle_deg": 9.535,
+    "od_diam_ratio": 0.131
+  },
+  "vistel9_right_0.png": {
+    "width": 1810,
+    "optic": {
+      "y1": 0.5948419889502763,
+      "y0": 0.42353149171270715,
+      "x0": 0.7177060773480664,
+      "x1": 0.8525569060773481
+    },
+    "fovea": {
+      "y": 0.5443977900552487,
+      "x": 0.39181657458563535
+    },
+    "height": 1810,
+    "orig_name": "vistel9_right_0.jpg",
+    "eye_id": "vistel9_right",
+    "split": "query",
+    "od_fovea_angle_deg": -5.116,
+    "od_diam_ratio": 0.1531
+  },
+  "vistel9_right_1.png": {
+    "width": 1810,
+    "optic": {
+      "y1": 0.6028331491712708,
+      "y0": 0.43901436464088395,
+      "x0": 0.7956198895027624,
+      "x1": 0.9184839779005525
+    },
+    "fovea": {
+      "y": 0.5598806629834254,
+      "x": 0.4709790055248619
+    },
+    "height": 1810,
+    "orig_name": "vistel9_right_1.jpg",
+    "eye_id": "vistel9_right",
+    "split": "gallery",
+    "od_fovea_angle_deg": -5.762,
+    "od_diam_ratio": 0.1433
+  },
+  "vistel9_right_2.png": {
+    "width": 1812,
+    "optic": {
+      "y1": 0.6123233995584989,
+      "y0": 0.4465066225165563,
+      "x0": 0.8016142384105961,
+      "x1": 0.9264762693156733
+    },
+    "fovea": {
+      "y": 0.568871412803532,
+      "x": 0.48171771523178814
+    },
+    "height": 1812,
+    "orig_name": "vistel9_right_2.jpg",
+    "eye_id": "vistel9_right",
+    "split": "gallery",
+    "od_fovea_angle_deg": -5.892,
+    "od_diam_ratio": 0.1453
+  }
+}

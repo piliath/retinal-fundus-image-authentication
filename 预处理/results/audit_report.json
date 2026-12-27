@@ -1,0 +1,73 @@
+{
+  "pipeline_version": "2.0_standard_ml_clean_lossless_png",
+  "near_dup_mae_threshold_255": 0.5,
+  "fire_strict_circle_ratio": 0.462,
+  "vistel_strict_circle_ratio": 0.47,
+  "vistel": {
+    "total_images": 198,
+    "format": "lossless_png",
+    "strict_circle_ratio": 0.47,
+    "unique_md5": 198,
+    "near_duplicates": 0,
+    "corrupted": 0,
+    "num_staff": 20,
+    "num_eyes": 40,
+    "query_count": 40,
+    "gallery_count": 158,
+    "query_gallery_md5_overlap": 0,
+    "lr_prior_accuracy": "198/198",
+    "resolutions": {
+      "1812x1812": 145,
+      "1814x1814": 17,
+      "1810x1810": 32,
+      "1816x1816": 2,
+      "2066x2066": 1,
+      "2070x2070": 1
+    }
+  },
+  "fire": {
+    "raw_files": 268,
+    "raw_pairs": 134,
+    "format": "lossless_png",
+    "strict_circle_ratio": 0.462,
+    "ground_truth_files": 134,
+    "stage1_unique_md5": 124,
+    "stage2_unique_photos": 122,
+    "near_duplicate_pairs_merged": [
+      {
+        "group_a": [
+          "P33_1.jpg"
+        ],
+        "group_b": [
+          "P06_2.jpg",
+          "S69_1.jpg",
+          "S70_2.jpg"
+        ],
+        "thumbnail_128_mae_255": 0.0428,
+        "fullres_2912_mae_255": 0.1345
+      },
+      {
+        "group_a": [
+          "P33_2.jpg"
+        ],
+        "group_b": [
+          "P06_1.jpg",
+          "P07_1.jpg"
+        ],
+        "thumbnail_128_mae_255": 0.0399,
+        "fullres_2912_mae_255": 0.1319
+      }
+    ],
+    "true_distinct_eyes": 41,
+    "raw_queries_leaked_in_raw_gallery": 50,
+    "raw_leaked_matrix_entries": 114,
+    "clean_split_query_count": 41,
+    "clean_split_gallery_count": 81,
+    "clean_split_overlap": 0,
+    "corrupted": 0,
+    "resolutions_unique": {
+      "2912x2912": 122
+    }
+  },
+  "all_zero_leakage_assertions_passed": true
+}
